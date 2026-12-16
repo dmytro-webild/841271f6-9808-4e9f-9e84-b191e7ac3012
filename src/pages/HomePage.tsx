@@ -117,8 +117,8 @@ export default function HomePage() {
               tag: "Focus Area 2",
               title: "Functional Medicine Clinics",
               description: "Managing complex lab protocols, multi-phase intake histories, and ongoing integrative care plans.",
-              imageSrc: "photo://functional medicine doctor consultation",
-              imageAlt: "Functional medicine doctor consulting patient"
+              imageSrc: "https://img.b2bpic.net/free-photo/african-american-doctor-using-touchpad-while-talking-senior-woman-nursing-home_637285-11318.jpg",
+              imageAlt: "African American doctor using touchpad while talking to senior woman at nursing home"
             },
             {
               title: "Practice Ops Oversight",
@@ -142,8 +142,8 @@ export default function HomePage() {
               tag: "Focus Area 3",
               title: "Weight Loss & GLP-1 Hormonal Clinics",
               description: "Streamlined dosage scheduling, lab result tracking, recurring prescription coordination, and patient check-in workflows.",
-              imageSrc: "photo://medical weight loss and hormonal clinic",
-              imageAlt: "Weight loss and hormonal clinic consultation"
+              imageSrc: "https://img.b2bpic.net/free-photo/doctor-massages-man-hospital_1157-38788.jpg",
+              imageAlt: "The doctor massages the man in the hospital"
             },
             {
               title: "Dedicated Practice Focus",
@@ -195,8 +195,8 @@ export default function HomePage() {
               quote: "Healthcare Business Ops transformed our intake and authorization process. Our clinicians reclaimed over 25 hours weekly and eliminated billing backlogs completely.",
               name: "Dr. Marcus Vance",
               role: "Clinical Director",
-              imageSrc: "photo://behavioral health therapist doctor portrait",
-              imageAlt: "Dr. Marcus Vance",
+              imageSrc: "https://img.b2bpic.net/free-photo/lifestyle-tattooed-people_23-2149667403.jpg",
+              imageAlt: "Lifestyle of tattooed people",
               stats: [
                 {
                   label: "Admin time saved",
@@ -213,8 +213,8 @@ export default function HomePage() {
               quote: "Managing complex multi-lab results and custom membership protocols used to strain our team. HBO brought total operational clarity and structure to our clinic.",
               name: "Dr. Elena Russo",
               role: "Lead Functional Physician",
-              imageSrc: "photo://functional medicine physician female portrait",
-              imageAlt: "Dr. Elena Russo",
+              imageSrc: "https://img.b2bpic.net/free-photo/cinematic-portrait-woman-working-healthcare-system-having-care-job_23-2151237579.jpg",
+              imageAlt: "Cinematic portrait of woman working in the healthcare system having a care job",
               stats: [
                 {
                   label: "Lab backlog",
@@ -231,8 +231,8 @@ export default function HomePage() {
               quote: "In the fast-paced GLP-1 space, operational execution is everything. Their team manages patient onboarding, dosage tracking reminders, and admin seamlessly.",
               name: "Dr. Chloe Bennett",
               role: "Medical Director & Owner",
-              imageSrc: "photo://female doctor wellness clinic portrait",
-              imageAlt: "Dr. Chloe Bennett",
+              imageSrc: "https://img.b2bpic.net/free-photo/smiley-female-doctor-posing-suit-stethoscope_23-2149014356.jpg",
+              imageAlt: "Smiley female doctor posing in suit and stethoscope",
               stats: [
                 {
                   label: "Onboarding speed",
