@@ -11,28 +11,28 @@ export default function Layout() {
           navItems={[
             {
               name: "About",
-              href: "#about"
+              href: "/#about"
             },
             {
               name: "Services",
-              href: "#services"
+              href: "/#services"
             },
             {
               name: "Impact",
-              href: "#metrics-tray-counters"
+              href: "/#metrics-tray-counters"
             },
             {
-              name: "Testimonials",
-              href: "#customers"
+              name: "Careers",
+              href: "/careers"
             },
             {
               name: "FAQ",
-              href: "#faq-tray-accordion-1"
+              href: "/#faq-tray-accordion-1"
             }
           ]}
           cta={{
             text: "Contact Us",
-            href: "#contact-dark-form-card"
+            href: "/#contact-dark-form-card"
           }}
           introDelay={1.2}
         />
@@ -50,36 +50,61 @@ export default function Layout() {
               links: [
                 {
                   text: "Home",
-                  href: "#home"
+                  href: "/"
                 },
                 {
                   text: "About Us",
-                  href: "#about"
+                  href: "/#about"
                 },
                 {
-                  text: "Services",
-                  href: "#services"
+                  text: "Services Focus",
+                  href: "/#services"
+                },
+                {
+                  text: "Careers",
+                  href: "/careers"
                 },
                 {
                   text: "Impact & Metrics",
-                  href: "#metrics-tray-counters"
+                  href: "/#metrics-tray-counters"
                 }
               ]
             },
             {
-              title: "Practice Support",
+              title: "Specialties",
               links: [
                 {
-                  text: "Client Testimonials",
-                  href: "#customers"
+                  text: "Behavioral Health",
+                  href: "/#services"
                 },
                 {
-                  text: "FAQs",
-                  href: "#faq-tray-accordion-1"
+                  text: "Functional Medicine",
+                  href: "/#services"
+                },
+                {
+                  text: "GLP-1 & Hormonal",
+                  href: "/#services"
                 },
                 {
                   text: "Consultation",
-                  href: "#contact-dark-form-card"
+                  href: "/#contact-dark-form-card"
+                }
+              ]
+            },
+            {
+              title: "Careers",
+              links: [
+                {
+                  text: "Open Positions",
+                  href: "/careers#open-positions"
+                },
+                {
+                  text: "Why Join Us",
+                  href: "/careers#why-join"
+                },
+                {
+                  text: "Apply Now",
+                  href: "/careers#apply"
                 }
               ]
             },
@@ -96,24 +121,7 @@ export default function Layout() {
                 },
                 {
                   text: "Get in Touch",
-                  href: "#contact-dark-form-card"
-                }
-              ]
-            },
-            {
-              title: "Legal",
-              links: [
-                {
-                  text: "Privacy Policy",
-                  href: "#"
-                },
-                {
-                  text: "Terms of Service",
-                  href: "#"
-                },
-                {
-                  text: "HIPAA Compliance",
-                  href: "#"
+                  href: "/#contact-dark-form-card"
                 }
               ]
             }

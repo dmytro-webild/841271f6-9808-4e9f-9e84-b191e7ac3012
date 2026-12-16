@@ -6,61 +6,58 @@ import TestimonialSpotlightCarousel from "@/components/sections/testimonial/Test
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
 import ContactDarkFormCard from "@/components/sections/contact/ContactDarkFormCard";
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
-import LoaderChipFill from "@/components/loaders/LoaderChipFill";
 
 export default function HomePage() {
   return (
     <>
-      <ScrollToneBackdrop
-
-      />
-
-      <LoaderChipFill
-        label="Healthcare Business Ops"
-      />
+      <ScrollToneBackdrop />
 
       <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
         <HeroBoardFrame
           className="bg-transparent"
-          tag="Medical Practice Management"
-          title="Optimize practice operations. Focus on care."
-          description="Streamlining day-to-day operations for medical practices. We handle administration so you can focus on patient care."
+          tag="Behavioral Health • Functional Medicine • GLP-1 Clinics"
+          title="Operations built for Behavioral, Functional & GLP-1 practices."
+          description="Streamlining day-to-day administration exclusively for Behavioral Health practices, Functional Medicine clinics, and Weight Loss / GLP-1 hormonal clinics."
           primaryButton={{
             text: "Schedule Consultation",
             href: "#contact-dark-form-card"
           }}
+          secondaryButton={{
+            text: "Explore Practice Focus",
+            href: "#services"
+          }}
           imageSrc="https://img.b2bpic.net/free-photo/office-arrangement-with-partitions_52683-99758.jpg"
-          imageAlt="office workspace with partitions"
+          imageAlt="Healthcare Business Ops practice management workspace"
           introDelay={1.2}
           kpis={[
             {
-              label: "Efficiency gain",
-              value: "30%",
-              delta: "+30%",
+              label: "Admin hours saved",
+              value: "25+ hrs",
+              delta: "Weekly",
               trend: [
-                12,
-                15,
+                14,
                 18,
-                22,
-                26,
-                30
+                21,
+                23,
+                25,
+                28
               ]
             },
             {
-              label: "Admin hours saved",
-              value: "20 hrs",
-              delta: "+20%"
+              label: "Specialties supported",
+              value: "3 Areas",
+              delta: "100% Focus"
             },
             {
-              label: "Practice rating",
-              value: "99%",
+              label: "Intake & Billing Accuracy",
+              value: "99.4%",
               trend: [
-                92,
                 94,
-                95,
+                96,
                 97,
                 98,
-                99
+                99,
+                99.4
               ]
             }
           ]}
@@ -70,22 +67,22 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutStatementIconRow" data-webild-section-id="AboutStatementIconRow-1" data-section="about" data-tone="card">
         <AboutStatementIconRow
           className="bg-transparent"
-          title="Healthcare Business Ops optimizes day-to-day medical practice administration, empowering clinical teams to focus fully on delivering exceptional patient care."
+          title="Healthcare Business Ops delivers specialized administrative management exclusively for Behavioral Health practices, Functional Medicine clinics, and Weight Loss/GLP-1 hormonal clinics."
           items={[
             {
-              icon: "clipboard-list",
-              title: "Streamlined Workflows",
-              description: "Optimize daily practice administration and scheduling without increasing internal staff workload."
+              icon: "brain",
+              title: "Behavioral Health Practices",
+              description: "Dedicated patient intake, recurring session scheduling, authorization tracking, and specialized therapy billing management."
             },
             {
-              icon: "trending-up",
-              title: "30% Efficiency Gain",
-              description: "Proven operational improvements that reduce administrative bottlenecks and lower clinic overhead."
+              icon: "activity",
+              title: "Functional Medicine Clinics",
+              description: "Streamlined multi-lab tracking, extended consultation rotas, custom intake workflows, and hybrid billing coordination."
             },
             {
-              icon: "shield-check",
-              title: "Regulatory Compliance",
-              description: "Dedicated support designed around strict medical standards and practice guidelines."
+              icon: "flame",
+              title: "Weight Loss & GLP-1 Clinics",
+              description: "Dosage tracking reminders, lab coordination, recurring prescription fulfillment workflows, and patient retention systems."
             }
           ]}
         />
@@ -94,63 +91,65 @@ export default function HomePage() {
       <div id="services" data-webild-section="FeaturesBentoWidgets" data-webild-section-id="FeaturesBentoWidgets-1" data-section="services" data-tone="deep" data-gallery>
         <FeaturesBentoWidgets
           className="bg-transparent"
-          tag="Our Services"
-          title="Comprehensive Administrative Management"
-          description="Tailored solutions for your clinic's daily operational challenges."
+          tag="Our Specialized Practice Focus"
+          title="Administrative Ops Built for Your Specialty"
+          description="Tailored operational solutions for Behavioral Health, Functional Medicine, and GLP-1 hormonal clinics."
           backgroundImageSrc="https://img.b2bpic.net/free-photo/contemporary-room-workplace-office-supplies-concept_53876-16311.jpg"
           items={[
             {
-              tag: "EHR & Admin",
-              title: "System Integration",
-              description: "Seamless operational workflow between practice tools and staff.",
+              tag: "Focus Area 1",
+              title: "Behavioral Health Practices",
+              description: "End-to-end administration for therapy centers, psychiatric practices, and counseling clinics.",
               tags: [
-                "EHR Systems",
                 "Patient Intake",
-                "Billing Ops",
-                "Staff Rotas"
+                "Prior Authorizations",
+                "EHR Workflow",
+                "Session Billing"
               ]
             },
             {
-              title: "Efficiency Gain",
-              description: "Average operational improvement delivered across client practices.",
-              value: "30%",
-              valueLabel: "operational efficiency gain"
+              title: "Provider Time Saved",
+              description: "Average weekly administrative time saved per clinician.",
+              value: "25+ hrs",
+              valueLabel: "weekly provider admin time saved"
             },
             {
-              title: "Scheduling & Patient Flow",
-              description: "Optimize daily intake and appointment systems for better clinic throughput.",
-              imageSrc: "https://img.b2bpic.net/free-photo/corporate-workers-brainstorming-together_23-2148804529.jpg",
-              imageAlt: "Corporate workers brainstorming together"
+              tag: "Focus Area 2",
+              title: "Functional Medicine Clinics",
+              description: "Managing complex lab protocols, multi-phase intake histories, and ongoing integrative care plans.",
+              imageSrc: "https://img.b2bpic.net/free-photo/african-american-doctor-using-touchpad-while-talking-senior-woman-nursing-home_637285-11318.jpg",
+              imageAlt: "African American doctor using touchpad while talking to senior woman at nursing home"
             },
             {
-              title: "Operational Oversight",
-              description: "Clear tracking of practice admin tasks and regulatory compliance items.",
+              title: "Practice Ops Oversight",
+              description: "Rigorous daily management of clinic workflows and regulatory compliance.",
               rows: [
                 {
-                  label: "Staff Credentialing",
-                  value: "Completed"
+                  label: "Patient Intake & Onboarding",
+                  value: "Optimized"
                 },
                 {
-                  label: "Quarterly Audit",
-                  value: "In Progress"
+                  label: "Insurance & Cash Billing",
+                  value: "Verified"
                 },
                 {
-                  label: "HIPAA Training",
-                  value: "Scheduled"
+                  label: "HIPAA & Protocol Audit",
+                  value: "Active"
                 }
               ]
             },
             {
-              title: "Compliance & Training",
-              description: "Keep staff updated on healthcare regulations and best operational standards.",
-              imageSrc: "https://img.b2bpic.net/free-photo/business-colleagues-banner-concept-with-copy-space_23-2149601493.jpg",
-              imageAlt: "Business colleagues banner concept with copy space"
+              tag: "Focus Area 3",
+              title: "Weight Loss & GLP-1 Hormonal Clinics",
+              description: "Streamlined dosage scheduling, lab result tracking, recurring prescription coordination, and patient check-in workflows.",
+              imageSrc: "https://img.b2bpic.net/free-photo/doctor-massages-man-hospital_1157-38788.jpg",
+              imageAlt: "The doctor massages the man in the hospital"
             },
             {
-              title: "Practice Support",
-              description: "Consistent administrative coverage across daily clinic operations.",
+              title: "Dedicated Practice Focus",
+              description: "We work exclusively with Behavioral Health, Functional Medicine, and GLP-1 clinics.",
               value: "100%",
-              valueLabel: "dedicated operational focus"
+              valueLabel: "specialized clinic focus"
             }
           ]}
         />
@@ -159,27 +158,27 @@ export default function HomePage() {
       <div id="metrics-tray-counters" data-webild-section="MetricsTrayCounters" data-webild-section-id="MetricsTrayCounters-1" data-section="metrics-tray-counters">
         <MetricsTrayCounters
           tag={{
-            text: "Practice Results",
+            text: "Specialized Impact",
             icon: "TrendingUp"
           }}
-          title="Measurable Impact on Your Clinic"
-          description="Proven operational improvements and administrative efficiency for growing medical practices."
+          title="Measurable Results for Specialized Clinics"
+          description="Proven administrative efficiency gains for growing Behavioral Health, Functional Medicine, and GLP-1 clinics."
           items={[
             {
-              value: "30%",
+              value: "35%",
               label: "Operational Efficiency Gain"
             },
             {
-              value: "45%",
-              label: "Reduction in Admin Workload"
+              value: "25+ hrs",
+              label: "Weekly Admin Time Saved Per Provider"
             },
             {
-              value: "98%",
-              label: "Billing Accuracy Rate"
+              value: "99.4%",
+              label: "Intake & Billing Accuracy Rate"
             },
             {
-              value: "15+",
-              label: "Years Managing Practices"
+              value: "3 Specialty Focuses",
+              label: "Behavioral, Functional & GLP-1 Clinics"
             }
           ]}
           ariaLabel="Key performance metrics and practice results"
@@ -189,59 +188,59 @@ export default function HomePage() {
       <div id="customers" data-webild-section="TestimonialSpotlightCarousel" data-webild-section-id="TestimonialSpotlightCarousel-1" data-section="customers">
         <TestimonialSpotlightCarousel
           tag="Client Success"
-          title="Trusted by Healthcare Providers"
+          title="Trusted by Specialized Practice Owners"
           items={[
             {
-              company: "Apex Medical Clinic",
-              quote: "Their support transformed our patient flow instantly. Practice operations now run with total clarity and zero administrative backlog.",
-              name: "Dr. Sarah Miller",
-              role: "Clinic Owner",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-working-as-doctor_23-2148827830.jpg",
-              imageAlt: "Woman working as doctor",
+              company: "Apex Behavioral Health Center",
+              quote: "Healthcare Business Ops transformed our intake and authorization process. Our clinicians reclaimed over 25 hours weekly and eliminated billing backlogs completely.",
+              name: "Dr. Marcus Vance",
+              role: "Clinical Director",
+              imageSrc: "https://img.b2bpic.net/free-photo/lifestyle-tattooed-people_23-2149667403.jpg",
+              imageAlt: "Lifestyle of tattooed people",
               stats: [
                 {
                   label: "Admin time saved",
-                  value: "15 hrs weekly"
+                  value: "28 hrs weekly"
                 },
                 {
-                  label: "Efficiency gain",
-                  value: "30%"
+                  label: "Intake efficiency",
+                  value: "+40%"
                 }
               ]
             },
             {
-              company: "Oakridge Pediatrics",
-              quote: "They reduced our administrative headaches significantly, allowing our clinical team to focus completely on patient care.",
+              company: "Oakridge Functional Medicine",
+              quote: "Managing complex multi-lab results and custom membership protocols used to strain our team. HBO brought total operational clarity and structure to our clinic.",
               name: "Dr. Elena Russo",
-              role: "Lead Pediatrician",
-              imageSrc: "https://img.b2bpic.net/free-photo/serious-doctor-using-laptop-office_23-2147896160.jpg",
-              imageAlt: "Serious doctor using laptop in office",
+              role: "Lead Functional Physician",
+              imageSrc: "https://img.b2bpic.net/free-photo/cinematic-portrait-woman-working-healthcare-system-having-care-job_23-2151237579.jpg",
+              imageAlt: "Cinematic portrait of woman working in the healthcare system having a care job",
               stats: [
                 {
-                  label: "Paperwork delay",
-                  value: "Down 40%"
+                  label: "Lab backlog",
+                  value: "Zero"
                 },
                 {
-                  label: "Patient retention",
-                  value: "98%"
+                  label: "Patient satisfaction",
+                  value: "99%"
                 }
               ]
             },
             {
-              company: "Beacon Health Practice",
-              quote: "Reliable, thorough, and highly professional team. The best operational partnership we have ever had for practice administration.",
-              name: "Connor Okafor",
-              role: "Practice Manager",
-              imageSrc: "https://img.b2bpic.net/free-photo/angry-businessman-looking-smartphone_23-2147705236.jpg",
-              imageAlt: "Angry businessman looking at smartphone",
+              company: "Vitality GLP-1 & Hormonal Health",
+              quote: "In the fast-paced GLP-1 space, operational execution is everything. Their team manages patient onboarding, dosage tracking reminders, and admin seamlessly.",
+              name: "Dr. Chloe Bennett",
+              role: "Medical Director & Owner",
+              imageSrc: "https://img.b2bpic.net/free-photo/smiley-female-doctor-posing-suit-stethoscope_23-2149014356.jpg",
+              imageAlt: "Smiley female doctor posing in suit and stethoscope",
               stats: [
                 {
-                  label: "Processing accuracy",
-                  value: "99%"
+                  label: "Onboarding speed",
+                  value: "+50%"
                 },
                 {
                   label: "Operational gain",
-                  value: "30%"
+                  value: "35%"
                 }
               ]
             }
@@ -251,67 +250,67 @@ export default function HomePage() {
 
       <div id="faq-tray-accordion-1" data-webild-section="FaqTrayAccordion" data-webild-section-id="FaqTrayAccordion-1" data-section="faq-tray-accordion-1">
         <FaqTrayAccordion
-          tag="Support"
+          tag="Support & FAQs"
           title="Frequently asked"
           highlight="questions"
           items={[
             {
-              title: "What medical practices do you serve?",
-              description: "We support a wide range of specialty and primary care medical practices across all administrative operations."
+              title: "What medical practices do you work with?",
+              description: "We work exclusively with three practice models: Behavioral Health practices (psychiatry, therapy, counseling), Functional Medicine clinics, and Weight Loss / GLP-1 hormonal clinics."
             },
             {
-              title: "How do we get started with your services?",
-              description: "Schedule a discovery call with our team so we can assess your clinic's specific operational needs."
+              title: "How do you support Behavioral Health practices?",
+              description: "We handle patient intake workflows, insurance authorization tracking, recurring session scheduling, therapist schedule rotas, and specialized therapy billing verification."
             },
             {
-              title: "Are your operational processes HIPAA compliant?",
-              description: "Absolutely. All our administrative workflows and patient management standards fully adhere to strict HIPAA regulations."
+              title: "What administrative solutions do you provide for GLP-1 and Hormonal clinics?",
+              description: "We streamline patient onboarding, lab result tracking, dosage schedule reminders, recurring prescription fulfillment workflows, and membership billing administration."
             },
             {
-              title: "Do you offer remote or on-site support?",
-              description: "Yes, we provide flexible, scalable remote administrative assistance as well as dedicated on-site operational support."
+              title: "Can you assist Functional Medicine clinics with complex lab tracking?",
+              description: "Yes! We manage complex multi-lab coordination, extended patient consultation scheduling, custom intake forms, and hybrid cash/insurance billing models."
             },
             {
-              title: "How do you optimize practice administrative efficiency?",
-              description: "We audit daily workflows and implement streamlined management procedures, delivering up to a 30% operational efficiency gain."
+              title: "Are your operational workflows HIPAA compliant?",
+              description: "Absolutely. All administrative workflows, patient management procedures, and communications strictly adhere to HIPAA security and privacy regulations."
             }
           ]}
           help={{
             label: "Direct Support",
-            title: "Still have questions?",
-            description: "Speak directly with Chloe Barnes and our practice operations team.",
+            title: "Have specific questions about your practice?",
+            description: "Speak directly with our specialized practice operations team today.",
             cta: {
               text: "Contact Us",
               href: "#contact-dark-form-card"
             },
             imageSrc: "https://img.b2bpic.net/free-photo/positive-friendly-business-company-executive-manager-sitting-inside-agency-space-caucasian-young-adult-woman-sitting-office-workspace-while-smiling-heartily-camera_482257-40707.jpg",
-            imageAlt: "Positive friendly business company executive manager sitting inside agency space. Caucasian young adult woman sitting in office workspace while smiling heartily at camera."
+            imageAlt: "Healthcare Business Ops practice consultant"
           }}
         />
       </div>
 
       <div id="contact-dark-form-card" data-webild-section="ContactDarkFormCard" data-webild-section-id="ContactDarkFormCard-1" data-section="contact-dark-form-card">
         <ContactDarkFormCard
-          title="Ready to Streamline Your Practice Operations?"
-          formTitle="Schedule Your Consultation"
+          title="Ready to Scale Your Behavioral Health, Functional Medicine, or GLP-1 Clinic?"
+          formTitle="Schedule Your Practice Consultation"
           fields={{
             name: "Full Name",
             email: "Email Address",
-            company: "Practice Name",
+            company: "Practice Name & Specialty",
             message: "Operational Needs"
           }}
           placeholders={{
             name: "Dr. Sarah Jenkins",
             email: "hello@healthcarebusinessops.com",
-            company: "Oakridge Medical Center",
-            message: "Tell us about your practice operations and staffing needs"
+            company: "Behavioral Health / Functional Medicine / GLP-1 Clinic",
+            message: "Tell us about your practice type and current administrative bottlenecks"
           }}
           submitText="Schedule Consultation"
           sendingText="Sending Request..."
-          successText="Thank you. We will contact your clinic shortly."
+          successText="Thank you. Our practice operations team will reach out shortly."
           errorText="Something went wrong. Please try again."
           imageSrc="https://img.b2bpic.net/free-photo/ambitious-women-executives-collaborating-diverse-work-environment_482257-114092.jpg"
-          imageAlt="Ambitious women executives collaborating in a diverse work environment"
+          imageAlt="Healthcare Business Ops consultants collaborating"
           ariaLabel="Contact Healthcare Business Ops"
         />
       </div>
