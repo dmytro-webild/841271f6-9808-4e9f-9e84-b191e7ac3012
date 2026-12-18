@@ -3,7 +3,8 @@ import AboutStatementIconRow from "@/components/sections/about/AboutStatementIco
 import FeaturesBentoWidgets from "@/components/sections/features/FeaturesBentoWidgets";
 import OurTeamSection from "@/components/sections/team/OurTeamSection";
 import MetricsTrayCounters from "@/components/sections/metrics/MetricsTrayCounters";
-import TestimonialSpotlightCarousel from "@/components/sections/testimonial/TestimonialSpotlightCarousel";
+import WorkflowFourSteps from "@/components/sections/howitworks/WorkflowFourSteps";
+import PricingPlansSection from "@/components/sections/pricing/PricingPlansSection";
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
 import ContactDarkFormCard from "@/components/sections/contact/ContactDarkFormCard";
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
@@ -170,96 +171,112 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="metrics-tray-counters" data-webild-section="MetricsTrayCounters" data-webild-section-id="MetricsTrayCounters-1" data-section="metrics-tray-counters">
+      <div id="what-you-can-count-on" data-webild-section="MetricsTrayCounters" data-webild-section-id="MetricsTrayCounters-1" data-section="what-you-can-count-on">
         <MetricsTrayCounters
-          tag={{
-            text: "Specialized Impact",
-            icon: "TrendingUp"
-          }}
-          title="Measurable Results for Behavioral Health Practices"
-          description="Proven administrative efficiency gains for growing therapy, counseling, and psychiatry practices."
+          title="What you can count on"
+          description="The same standards on every account, from a solo therapist to a group practice."
           items={[
             {
-              value: "35%",
-              label: "Operational Efficiency Gain"
+              value: "9 years",
+              label: "Of US healthcare admin experience leading your account"
             },
             {
-              value: "25+ hrs",
-              label: "Weekly Admin Time Saved Per Provider"
+              value: "1 lead",
+              label: "Who knows your practice by name"
             },
             {
-              value: "99.4%",
-              label: "Intake & Billing Accuracy Rate"
+              value: "Daily",
+              label: "End-of-day report on calls, bookings and open items"
             },
             {
-              value: "100%",
-              label: "Behavioral Health Practice Focus"
+              value: "Backup",
+              label: "A second trained person, so your desk stays covered"
             }
           ]}
-          ariaLabel="Key performance metrics and practice results"
+          ariaLabel="What you can count on"
         />
       </div>
 
-      <div id="how-it-works" data-webild-section="TestimonialSpotlightCarousel" data-webild-section-id="TestimonialSpotlightCarousel-1" data-section="how-it-works">
-        <TestimonialSpotlightCarousel
-          tag="Client Success"
-          title="Trusted by Behavioral Health Practice Owners"
-          items={[
+      <div id="how-it-works" data-webild-section="WorkflowFourSteps" data-webild-section-id="WorkflowFourSteps-1" data-section="how-it-works">
+        <WorkflowFourSteps
+          tag="How It Works"
+          title="Four steps to a covered front desk"
+          steps={[
             {
-              company: "Apex Behavioral Health Center",
-              quote: "Healthcare Business Ops transformed our intake and authorization process. Our clinicians reclaimed over 25 hours weekly and eliminated billing backlogs completely.",
-              name: "Dr. Marcus Vance",
-              role: "Clinical Director",
-              imageSrc: "https://img.b2bpic.net/free-photo/doctor-appointment_268835-939.jpg",
-              imageAlt: "Doctor appointment",
-              stats: [
-                {
-                  label: "Admin time saved",
-                  value: "28 hrs weekly"
-                },
-                {
-                  label: "Intake efficiency",
-                  value: "+40%"
-                }
-              ]
+              number: "1",
+              title: "Free call",
+              description: "Tell us what is piling up. We’ll tell you what we would take over and what it would cost."
             },
             {
-              company: "Serenity Therapy & Counseling",
-              quote: "Managing client intake and recurring session rotas used to strain our administrative team. HBO brought total operational clarity and structure to our practice.",
-              name: "Dr. Elena Russo",
-              role: "Practice Owner & Psychologist",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-doing-speech-therapy-with-kids_23-2149110276.jpg",
-              imageAlt: "Young woman doing speech therapy with kids",
-              stats: [
-                {
-                  label: "Billing backlog",
-                  value: "Zero"
-                },
-                {
-                  label: "Client satisfaction",
-                  value: "99%"
-                }
-              ]
+              number: "2",
+              title: "Agreement and BAA",
+              description: "Scope, hours and price in writing, signed before we open a single record."
             },
             {
-              company: "Summit Psychiatric Group",
-              quote: "In a busy psychiatric practice, operational execution is everything. Their team manages client onboarding, insurance verification, and EHR administration seamlessly.",
-              name: "Dr. Chloe Bennett",
-              role: "Medical Director & Lead Psychiatrist",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-working-office-using-printer_23-2149456957.jpg",
-              imageAlt: "Woman working in the office and using printer",
-              stats: [
-                {
-                  label: "Onboarding speed",
-                  value: "+50%"
-                },
-                {
-                  label: "Operational gain",
-                  value: "35%"
-                }
-              ]
+              number: "3",
+              title: "Setup",
+              description: "We learn your EHR, phone system, scripts and scheduling rules, and write them down step by step."
+            },
+            {
+              number: "4",
+              title: "We take the desk",
+              description: "Your coordinator starts, and you get a report at the end of each day."
             }
           ]}
+        />
+      </div>
+
+      <div id="pricing" data-webild-section="PricingPlansSection" data-webild-section-id="PricingPlansSection-1" data-section="pricing">
+        <PricingPlansSection
+          tag="Pricing"
+          title="Simple monthly plans"
+          description="Choose the hours you need. Every plan includes a trained coordinator, an account lead, daily reports and a signed BAA."
+          plans={[
+            {
+              name: "Front Desk Starter",
+              price: "$700 a month",
+              hours: "40 a month",
+              bestFor: "Solo therapists and psychiatric NPs",
+              includes: [
+                "Calls, voicemail and email",
+                "Scheduling and reminders",
+                "Intake paperwork"
+              ],
+              buttonText: "Book a Free Call",
+              buttonHref: "#contact-dark-form-card"
+            },
+            {
+              name: "Front Desk + Intake",
+              isRecommended: true,
+              price: "$1,280 a month",
+              hours: "80 a month (part time)",
+              bestFor: "Growing group practices",
+              includes: [
+                "Everything in Starter",
+                "New inquiry follow-up",
+                "Insurance verification",
+                "Waitlist management"
+              ],
+              buttonText: "Book a Free Call",
+              buttonHref: "#contact-dark-form-card"
+            },
+            {
+              name: "Full Practice Support",
+              price: "$2,240 a month",
+              hours: "160 a month (full time)",
+              bestFor: "Busy multi-clinician practices",
+              includes: [
+                "Everything in Front Desk + Intake",
+                "Billing support",
+                "Prior authorizations",
+                "Referral tracking",
+                "Weekly owner reports"
+              ],
+              buttonText: "Book a Free Call",
+              buttonHref: "#contact-dark-form-card"
+            }
+          ]}
+          footerNote="Plans run month to month. EHR setup, workflow automation and website projects are quoted separately."
         />
       </div>
 
