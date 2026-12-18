@@ -53,16 +53,16 @@ const KpiCard = ({ kpi, index, progress, delay }: { kpi: Kpi; index: number; pro
   const slot = SLOTS[index];
   const y = useTransform(progress, [0, 1], [0, reduce ? 0 : slot.depth]);
   return (
-    <motion.div style={{ y }} className={cn("absolute z-10 w-[clamp(8.5rem,17vw,13.5rem)]", slot.place)}>
+    <motion.div style={{ y }} className={cn("absolute z-10 w-[clamp(10rem,21vw,16.5rem)]", slot.place)}>
       <motion.div
         initial={reduce ? false : { opacity: 0, y: 32, scale: 0.94 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
         transition={{ ...spring, delay }}
-        className="flex flex-col gap-[clamp(0.375rem,0.8vw,0.625rem)] rounded-[var(--radius-image)] bg-card/85 p-[clamp(0.75rem,1.2vw,1.125rem)] text-card-foreground shadow-[0_1.5rem_3rem_-1.25rem_color-mix(in_srgb,var(--deep)_40%,transparent)] ring-1 ring-card/60 backdrop-blur-xl"
+        className="flex flex-col gap-[clamp(0.25rem,0.5vw,0.5rem)] rounded-[var(--radius-image)] bg-card/90 p-[clamp(0.75rem,1.2vw,1.125rem)] text-card-foreground shadow-[0_1.5rem_3rem_-1.25rem_color-mix(in_srgb,var(--deep)_40%,transparent)] ring-1 ring-card/60 backdrop-blur-xl"
       >
-        <p className="text-[length:var(--text-small)] leading-[1.3] text-muted-foreground [overflow-wrap:anywhere]">{kpi.label}</p>
+        <p className="text-[length:var(--text-small)] font-medium leading-[1.3] text-muted-foreground [overflow-wrap:anywhere]">{kpi.label}</p>
         <div className="flex flex-wrap items-center gap-x-[0.5rem] gap-y-[0.25rem]">
-          <p className="whitespace-nowrap font-[family-name:var(--font-heading)] text-[length:clamp(1.25rem,2.4vw,2rem)] leading-[1.1] tracking-[var(--heading-tracking)]">{kpi.value}</p>
+          <p className="font-[family-name:var(--font-heading)] text-[length:clamp(0.95rem,1.4vw,1.25rem)] font-bold leading-[1.25] tracking-[var(--heading-tracking)] text-foreground [overflow-wrap:anywhere]">{kpi.value}</p>
           {kpi.delta && <p className="shrink-0 rounded-full bg-accent px-[0.5rem] py-[0.0625rem] text-[length:0.75rem] leading-[1.5] text-accent-foreground">{kpi.delta}</p>}
         </div>
         {kpi.trend && kpi.trend.length > 1 && <Spark points={kpi.trend} />}
