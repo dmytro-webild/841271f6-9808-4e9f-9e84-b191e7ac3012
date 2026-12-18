@@ -98,8 +98,8 @@ export default function HomePage() {
             {
               title: "Scheduling and Client Care Coordination",
               description: "Recurring sessions, reschedules, reminders and waitlists, plus follow-up with clients who cancel or go quiet.",
-              imageSrc: "photo://calm therapy office",
-              imageAlt: "Calm therapy office"
+              imageSrc: "https://img.b2bpic.net/free-photo/3d-render-modern-home-office_1048-17753.jpg",
+              imageAlt: "3D Render of a modern home office"
             },
             {
               title: "Insurance Verification and Billing Support",
@@ -122,8 +122,8 @@ export default function HomePage() {
             {
               title: "Practice Management and Workflow Setup",
               description: "EHR setup and cleanup, intake automations, referral tracking and weekly reports that show what is booked, pending and paid.",
-              imageSrc: "photo://telehealth session on a laptop",
-              imageAlt: "Telehealth session on a laptop"
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-taking-notes-from-her-friend-s-doctor_23-2148944851.jpg",
+              imageAlt: "Woman taking notes from her friends doctor"
             },
             {
               title: "Systems We Already Know",
