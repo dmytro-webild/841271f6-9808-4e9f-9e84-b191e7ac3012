@@ -10,28 +10,28 @@ export default function Layout() {
           brand="Healthcare Business Ops"
           navItems={[
             {
-              name: "About",
-              href: "/#about"
-            },
-            {
               name: "Services",
               href: "/#services"
             },
             {
-              name: "Impact",
-              href: "/#metrics-tray-counters"
+              name: "How It Works",
+              href: "/#how-it-works"
             },
             {
-              name: "Careers",
-              href: "/careers"
+              name: "Our Team",
+              href: "/#our-team"
+            },
+            {
+              name: "Pricing",
+              href: "/#pricing"
             },
             {
               name: "FAQ",
-              href: "/#faq-tray-accordion-1"
+              href: "/#faq"
             }
           ]}
           cta={{
-            text: "Contact Us",
+            text: "Book a Free Call",
             href: "/#contact-dark-form-card"
           }}
           introDelay={1.2}
@@ -53,20 +53,28 @@ export default function Layout() {
                   href: "/"
                 },
                 {
-                  text: "About Us",
-                  href: "/#about"
+                  text: "Services",
+                  href: "/#services"
                 },
                 {
-                  text: "Services Focus",
-                  href: "/#services"
+                  text: "How It Works",
+                  href: "/#how-it-works"
+                },
+                {
+                  text: "Our Team",
+                  href: "/#our-team"
+                },
+                {
+                  text: "Pricing",
+                  href: "/#pricing"
+                },
+                {
+                  text: "FAQ",
+                  href: "/#faq"
                 },
                 {
                   text: "Careers",
                   href: "/careers"
-                },
-                {
-                  text: "Impact & Metrics",
-                  href: "/#metrics-tray-counters"
                 }
               ]
             },
@@ -78,15 +86,15 @@ export default function Layout() {
                   href: "/#services"
                 },
                 {
-                  text: "Functional Medicine",
+                  text: "Remote Front Desk",
                   href: "/#services"
                 },
                 {
-                  text: "GLP-1 & Hormonal",
+                  text: "Intake & Verification",
                   href: "/#services"
                 },
                 {
-                  text: "Consultation",
+                  text: "Free Consultation",
                   href: "/#contact-dark-form-card"
                 }
               ]

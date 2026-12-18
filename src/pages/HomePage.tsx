@@ -15,50 +15,32 @@ export default function HomePage() {
       <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
         <HeroBoardFrame
           className="bg-transparent"
-          tag="Behavioral Health • Functional Medicine • GLP-1 Clinics"
-          title="Operations built for Behavioral, Functional & GLP-1 practices."
-          description="Streamlining day-to-day administration exclusively for Behavioral Health practices, Functional Medicine clinics, and Weight Loss / GLP-1 hormonal clinics."
+          tag="Therapy • Counseling • Psychiatry"
+          title="The remote front desk and intake team for behavioral health practices."
+          description="We answer your calls, book your intakes, verify insurance and keep your EHR up to date, so your hours go to clients. You get one account lead and a HIPAA-trained team behind her."
           primaryButton={{
-            text: "Schedule Consultation",
+            text: "Book a Free Call",
             href: "#contact-dark-form-card"
           }}
           secondaryButton={{
-            text: "Explore Practice Focus",
-            href: "#services"
+            text: "See Plans and Pricing",
+            href: "#pricing"
           }}
           imageSrc="https://img.b2bpic.net/free-photo/office-arrangement-with-partitions_52683-99758.jpg"
           imageAlt="Healthcare Business Ops practice management workspace"
           introDelay={1.2}
           kpis={[
             {
-              label: "Admin hours saved",
-              value: "25+ hrs",
-              delta: "Weekly",
-              trend: [
-                14,
-                18,
-                21,
-                23,
-                25,
-                28
-              ]
+              label: "Founder’s experience:",
+              value: "9 years in healthcare administration"
             },
             {
-              label: "Specialties supported",
-              value: "3 Areas",
-              delta: "100% Focus"
+              label: "Practice focus:",
+              value: "1 specialty, behavioral health"
             },
             {
-              label: "Intake & Billing Accuracy",
-              value: "99.4%",
-              trend: [
-                94,
-                96,
-                97,
-                98,
-                99,
-                99.4
-              ]
+              label: "Your point of contact:",
+              value: "1 account lead"
             }
           ]}
         />
@@ -185,7 +167,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="customers" data-webild-section="TestimonialSpotlightCarousel" data-webild-section-id="TestimonialSpotlightCarousel-1" data-section="customers">
+      <div id="how-it-works" data-webild-section="TestimonialSpotlightCarousel" data-webild-section-id="TestimonialSpotlightCarousel-1" data-section="how-it-works">
         <TestimonialSpotlightCarousel
           tag="Client Success"
           title="Trusted by Specialized Practice Owners"
@@ -248,7 +230,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="faq-tray-accordion-1" data-webild-section="FaqTrayAccordion" data-webild-section-id="FaqTrayAccordion-1" data-section="faq-tray-accordion-1">
+      <div id="faq" data-webild-section="FaqTrayAccordion" data-webild-section-id="FaqTrayAccordion-1" data-section="faq">
         <FaqTrayAccordion
           tag="Support & FAQs"
           title="Frequently asked"
