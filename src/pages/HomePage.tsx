@@ -1,6 +1,7 @@
 import HeroBoardFrame from "@/components/sections/hero/HeroBoardFrame";
 import AboutStatementIconRow from "@/components/sections/about/AboutStatementIconRow";
 import FeaturesBentoWidgets from "@/components/sections/features/FeaturesBentoWidgets";
+import OurTeamSection from "@/components/sections/team/OurTeamSection";
 import MetricsTrayCounters from "@/components/sections/metrics/MetricsTrayCounters";
 import TestimonialSpotlightCarousel from "@/components/sections/testimonial/TestimonialSpotlightCarousel";
 import FaqTrayAccordion from "@/components/sections/faq/FaqTrayAccordion";
@@ -49,22 +50,22 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutStatementIconRow" data-webild-section-id="AboutStatementIconRow-1" data-section="about" data-tone="card">
         <AboutStatementIconRow
           className="bg-transparent"
-          title="Healthcare Business Ops delivers specialized administrative management exclusively for Behavioral Health practices."
+          title="A new client calls while you’re in session. If nobody picks up, they call the next therapist on their list. We’re the team that answers."
           items={[
             {
-              icon: "brain",
-              title: "Therapy & Counseling Practices",
-              description: "Dedicated client intake, recurring session scheduling, authorization tracking, and specialized therapy billing management."
+              icon: "phone-call",
+              title: "Front Desk and Phones",
+              description: "Calls, voicemail and email answered in your practice’s name, during your office hours."
             },
             {
-              icon: "activity",
-              title: "Psychiatric & Medical Care",
-              description: "Streamlined prescription workflows, provider schedule rotas, custom intake procedures, and EHR documentation compliance."
+              icon: "calendar-check",
+              title: "Intake and Scheduling",
+              description: "New inquiries called back, matched with the right clinician and booked, with paperwork done before the first session."
             },
             {
-              icon: "flame",
-              title: "Mental Health Centers",
-              description: "Prior authorization tracking, insurance verification, client retention systems, and revenue cycle administration."
+              icon: "file-text",
+              title: "Insurance and Billing Support",
+              description: "Benefits and eligibility checked, copays entered, and prior authorizations and claims followed up."
             }
           ]}
         />
@@ -73,65 +74,97 @@ export default function HomePage() {
       <div id="services" data-webild-section="FeaturesBentoWidgets" data-webild-section-id="FeaturesBentoWidgets-1" data-section="services" data-tone="deep" data-gallery>
         <FeaturesBentoWidgets
           className="bg-transparent"
-          tag="Our Specialized Practice Focus"
-          title="Administrative Ops Built for Behavioral Health"
-          description="Tailored operational solutions exclusively for Behavioral Health practices."
+          tag="What We Do"
+          title="Your whole front office, handled remotely"
+          description="Fill one role or hand over the full desk. We cover the jobs a therapy or psychiatry practice usually hires for."
           backgroundImageSrc="https://img.b2bpic.net/free-photo/contemporary-room-workplace-office-supplies-concept_53876-16311.jpg"
           items={[
             {
-              tag: "Focus Area 1",
-              title: "Therapy & Counseling Clinics",
-              description: "End-to-end administration for private therapy practices, counseling centers, and group mental health practices.",
+              title: "Intake Coordinator",
+              description: "We call new inquiries back, answer their first questions, match them with the right clinician and book the intake.",
               tags: [
-                "Patient Intake",
-                "Prior Authorizations",
-                "EHR Workflow",
-                "Session Billing"
+                "New Client Inquiries",
+                "Clinician Matching",
+                "Intake Paperwork",
+                "Client Portal"
               ]
             },
             {
-              title: "Provider Time Saved",
-              description: "Average weekly administrative time saved per clinician.",
-              value: "25+ hrs",
-              valueLabel: "weekly provider admin time saved"
+              title: "Virtual Front Desk",
+              description: "Inbound calls, voicemail and email covered during your Eastern or Central office hours.",
+              value: "Mon–Fri",
+              valueLabel: "Inbound calls, voicemail and email covered during your Eastern or Central office hours."
             },
             {
-              tag: "Focus Area 2",
-              title: "Psychiatry & Medical Management",
-              description: "Managing medication management rotas, patient intake histories, and ongoing psychiatric care plans.",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-clipboard-glasses_23-2148916110.jpg",
-              imageAlt: "Close up clipboard and glasses"
+              title: "Scheduling and Client Care Coordination",
+              description: "Recurring sessions, reschedules, reminders and waitlists, plus follow-up with clients who cancel or go quiet.",
+              imageSrc: "https://img.b2bpic.net/free-photo/3d-render-modern-home-office_1048-17753.jpg",
+              imageAlt: "3D Render of a modern home office"
             },
             {
-              title: "Practice Ops Oversight",
-              description: "Rigorous daily management of clinic workflows and regulatory compliance.",
+              title: "Insurance Verification and Billing Support",
+              description: "The insurance work that has to happen around every session.",
               rows: [
                 {
-                  label: "Patient Intake & Onboarding",
-                  value: "Optimized"
-                },
-                {
-                  label: "Insurance & Cash Billing",
+                  label: "Eligibility and benefits",
                   value: "Verified"
                 },
                 {
-                  label: "HIPAA & Protocol Audit",
-                  value: "Active"
+                  label: "Copays and balances",
+                  value: "Entered"
+                },
+                {
+                  label: "Prior auths and claims",
+                  value: "Followed up"
                 }
               ]
             },
             {
-              tag: "Focus Area 3",
-              title: "Intake & Authorization Management",
-              description: "Streamlined client onboarding, benefit verification, prior authorization processing, and check-in workflows.",
-              imageSrc: "https://img.b2bpic.net/free-photo/confident-businesswoman-working-with-tablet-desk_1098-21299.jpg",
-              imageAlt: "Confident businesswoman working with tablet at desk"
+              title: "Practice Management and Workflow Setup",
+              description: "EHR setup and cleanup, intake automations, referral tracking and weekly reports that show what is booked, pending and paid.",
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-taking-notes-from-her-friend-s-doctor_23-2148944851.jpg",
+              imageAlt: "Woman taking notes from her friends doctor"
             },
             {
-              title: "Dedicated Practice Focus",
-              description: "We work exclusively with Behavioral Health practices.",
-              value: "100%",
-              valueLabel: "behavioral health focus"
+              title: "Systems We Already Know",
+              description: "SimplePractice, TherapyNotes, Practice Better, Healthie, Office Ally, Charm EHR, Headway and Availity.",
+              tags: [
+                "SimplePractice",
+                "TherapyNotes",
+                "Practice Better",
+                "Healthie",
+                "Office Ally",
+                "Charm EHR",
+                "Headway",
+                "Availity"
+              ]
+            }
+          ]}
+        />
+      </div>
+
+      <div id="our-team" data-webild-section="OurTeamSection" data-webild-section-id="OurTeamSection-1" data-section="our-team">
+        <OurTeamSection
+          className="bg-transparent"
+          tag="Our Team"
+          title="Meet the team behind your front desk"
+          description1="Healthcare Business Ops is led by Fatima Ahsan. She has spent nine years in remote healthcare administration for US practices, and has run the front office of a 10-clinician counseling practice herself: scheduling, calls, billing and every insurance question that came up."
+          description2="Fatima learns how your practice works, then trains the coordinators who cover your desk each day. You always know who is on your account, and you can always reach Fatima."
+          points={[
+            {
+              icon: "shieldCheck",
+              title: "HIPAA-trained",
+              description: "Every team member completes HIPAA training before working with client information. We sign a Business Associate Agreement (BAA) with your practice first."
+            },
+            {
+              icon: "heart",
+              title: "Trained for behavioral health",
+              description: "We speak calmly with people who may be asking for help for the first time, and we know an intake from a medication check."
+            },
+            {
+              icon: "userCheck",
+              title: "Led by one person",
+              description: "Fatima sets up your account, checks the work and answers for it."
             }
           ]}
         />
