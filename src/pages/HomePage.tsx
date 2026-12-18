@@ -26,8 +26,8 @@ export default function HomePage() {
             text: "See Plans and Pricing",
             href: "#pricing"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/office-arrangement-with-partitions_52683-99758.jpg"
-          imageAlt="Healthcare Business Ops practice management workspace"
+          imageSrc="https://img.b2bpic.net/free-photo/customer-service-cute-blonde-girl-office-shirt-with-headset-computer-typing-laptop_140725-163826.jpg"
+          imageAlt="Customer service cute blonde girl office shirt with headset and computer typing on laptop"
           introDelay={1.2}
           kpis={[
             {
@@ -49,22 +49,22 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutStatementIconRow" data-webild-section-id="AboutStatementIconRow-1" data-section="about" data-tone="card">
         <AboutStatementIconRow
           className="bg-transparent"
-          title="Healthcare Business Ops delivers specialized administrative management exclusively for Behavioral Health practices, Functional Medicine clinics, and Weight Loss/GLP-1 hormonal clinics."
+          title="Healthcare Business Ops delivers specialized administrative management exclusively for Behavioral Health practices."
           items={[
             {
               icon: "brain",
-              title: "Behavioral Health Practices",
-              description: "Dedicated patient intake, recurring session scheduling, authorization tracking, and specialized therapy billing management."
+              title: "Therapy & Counseling Practices",
+              description: "Dedicated client intake, recurring session scheduling, authorization tracking, and specialized therapy billing management."
             },
             {
               icon: "activity",
-              title: "Functional Medicine Clinics",
-              description: "Streamlined multi-lab tracking, extended consultation rotas, custom intake workflows, and hybrid billing coordination."
+              title: "Psychiatric & Medical Care",
+              description: "Streamlined prescription workflows, provider schedule rotas, custom intake procedures, and EHR documentation compliance."
             },
             {
               icon: "flame",
-              title: "Weight Loss & GLP-1 Clinics",
-              description: "Dosage tracking reminders, lab coordination, recurring prescription fulfillment workflows, and patient retention systems."
+              title: "Mental Health Centers",
+              description: "Prior authorization tracking, insurance verification, client retention systems, and revenue cycle administration."
             }
           ]}
         />
@@ -74,14 +74,14 @@ export default function HomePage() {
         <FeaturesBentoWidgets
           className="bg-transparent"
           tag="Our Specialized Practice Focus"
-          title="Administrative Ops Built for Your Specialty"
-          description="Tailored operational solutions for Behavioral Health, Functional Medicine, and GLP-1 hormonal clinics."
+          title="Administrative Ops Built for Behavioral Health"
+          description="Tailored operational solutions exclusively for Behavioral Health practices."
           backgroundImageSrc="https://img.b2bpic.net/free-photo/contemporary-room-workplace-office-supplies-concept_53876-16311.jpg"
           items={[
             {
               tag: "Focus Area 1",
-              title: "Behavioral Health Practices",
-              description: "End-to-end administration for therapy centers, psychiatric practices, and counseling clinics.",
+              title: "Therapy & Counseling Clinics",
+              description: "End-to-end administration for private therapy practices, counseling centers, and group mental health practices.",
               tags: [
                 "Patient Intake",
                 "Prior Authorizations",
@@ -97,10 +97,10 @@ export default function HomePage() {
             },
             {
               tag: "Focus Area 2",
-              title: "Functional Medicine Clinics",
-              description: "Managing complex lab protocols, multi-phase intake histories, and ongoing integrative care plans.",
-              imageSrc: "https://img.b2bpic.net/free-photo/african-american-doctor-using-touchpad-while-talking-senior-woman-nursing-home_637285-11318.jpg",
-              imageAlt: "African American doctor using touchpad while talking to senior woman at nursing home"
+              title: "Psychiatry & Medical Management",
+              description: "Managing medication management rotas, patient intake histories, and ongoing psychiatric care plans.",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-clipboard-glasses_23-2148916110.jpg",
+              imageAlt: "Close up clipboard and glasses"
             },
             {
               title: "Practice Ops Oversight",
@@ -122,16 +122,16 @@ export default function HomePage() {
             },
             {
               tag: "Focus Area 3",
-              title: "Weight Loss & GLP-1 Hormonal Clinics",
-              description: "Streamlined dosage scheduling, lab result tracking, recurring prescription coordination, and patient check-in workflows.",
-              imageSrc: "https://img.b2bpic.net/free-photo/doctor-massages-man-hospital_1157-38788.jpg",
-              imageAlt: "The doctor massages the man in the hospital"
+              title: "Intake & Authorization Management",
+              description: "Streamlined client onboarding, benefit verification, prior authorization processing, and check-in workflows.",
+              imageSrc: "https://img.b2bpic.net/free-photo/confident-businesswoman-working-with-tablet-desk_1098-21299.jpg",
+              imageAlt: "Confident businesswoman working with tablet at desk"
             },
             {
               title: "Dedicated Practice Focus",
-              description: "We work exclusively with Behavioral Health, Functional Medicine, and GLP-1 clinics.",
+              description: "We work exclusively with Behavioral Health practices.",
               value: "100%",
-              valueLabel: "specialized clinic focus"
+              valueLabel: "behavioral health focus"
             }
           ]}
         />
@@ -143,8 +143,8 @@ export default function HomePage() {
             text: "Specialized Impact",
             icon: "TrendingUp"
           }}
-          title="Measurable Results for Specialized Clinics"
-          description="Proven administrative efficiency gains for growing Behavioral Health, Functional Medicine, and GLP-1 clinics."
+          title="Measurable Results for Behavioral Health Practices"
+          description="Proven administrative efficiency gains for growing therapy, counseling, and psychiatry practices."
           items={[
             {
               value: "35%",
@@ -159,8 +159,8 @@ export default function HomePage() {
               label: "Intake & Billing Accuracy Rate"
             },
             {
-              value: "3 Specialty Focuses",
-              label: "Behavioral, Functional & GLP-1 Clinics"
+              value: "100%",
+              label: "Behavioral Health Practice Focus"
             }
           ]}
           ariaLabel="Key performance metrics and practice results"
@@ -170,15 +170,15 @@ export default function HomePage() {
       <div id="how-it-works" data-webild-section="TestimonialSpotlightCarousel" data-webild-section-id="TestimonialSpotlightCarousel-1" data-section="how-it-works">
         <TestimonialSpotlightCarousel
           tag="Client Success"
-          title="Trusted by Specialized Practice Owners"
+          title="Trusted by Behavioral Health Practice Owners"
           items={[
             {
               company: "Apex Behavioral Health Center",
               quote: "Healthcare Business Ops transformed our intake and authorization process. Our clinicians reclaimed over 25 hours weekly and eliminated billing backlogs completely.",
               name: "Dr. Marcus Vance",
               role: "Clinical Director",
-              imageSrc: "https://img.b2bpic.net/free-photo/lifestyle-tattooed-people_23-2149667403.jpg",
-              imageAlt: "Lifestyle of tattooed people",
+              imageSrc: "https://img.b2bpic.net/free-photo/doctor-appointment_268835-939.jpg",
+              imageAlt: "Doctor appointment",
               stats: [
                 {
                   label: "Admin time saved",
@@ -191,30 +191,30 @@ export default function HomePage() {
               ]
             },
             {
-              company: "Oakridge Functional Medicine",
-              quote: "Managing complex multi-lab results and custom membership protocols used to strain our team. HBO brought total operational clarity and structure to our clinic.",
+              company: "Serenity Therapy & Counseling",
+              quote: "Managing client intake and recurring session rotas used to strain our administrative team. HBO brought total operational clarity and structure to our practice.",
               name: "Dr. Elena Russo",
-              role: "Lead Functional Physician",
-              imageSrc: "https://img.b2bpic.net/free-photo/cinematic-portrait-woman-working-healthcare-system-having-care-job_23-2151237579.jpg",
-              imageAlt: "Cinematic portrait of woman working in the healthcare system having a care job",
+              role: "Practice Owner & Psychologist",
+              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-doing-speech-therapy-with-kids_23-2149110276.jpg",
+              imageAlt: "Young woman doing speech therapy with kids",
               stats: [
                 {
-                  label: "Lab backlog",
+                  label: "Billing backlog",
                   value: "Zero"
                 },
                 {
-                  label: "Patient satisfaction",
+                  label: "Client satisfaction",
                   value: "99%"
                 }
               ]
             },
             {
-              company: "Vitality GLP-1 & Hormonal Health",
-              quote: "In the fast-paced GLP-1 space, operational execution is everything. Their team manages patient onboarding, dosage tracking reminders, and admin seamlessly.",
+              company: "Summit Psychiatric Group",
+              quote: "In a busy psychiatric practice, operational execution is everything. Their team manages client onboarding, insurance verification, and EHR administration seamlessly.",
               name: "Dr. Chloe Bennett",
-              role: "Medical Director & Owner",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiley-female-doctor-posing-suit-stethoscope_23-2149014356.jpg",
-              imageAlt: "Smiley female doctor posing in suit and stethoscope",
+              role: "Medical Director & Lead Psychiatrist",
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-working-office-using-printer_23-2149456957.jpg",
+              imageAlt: "Woman working in the office and using printer",
               stats: [
                 {
                   label: "Onboarding speed",
@@ -237,20 +237,20 @@ export default function HomePage() {
           highlight="questions"
           items={[
             {
-              title: "What medical practices do you work with?",
-              description: "We work exclusively with three practice models: Behavioral Health practices (psychiatry, therapy, counseling), Functional Medicine clinics, and Weight Loss / GLP-1 hormonal clinics."
+              title: "What practices do you work with?",
+              description: "We work exclusively with Behavioral Health practices (psychiatry, therapy, counseling, and mental health centers)."
             },
             {
               title: "How do you support Behavioral Health practices?",
               description: "We handle patient intake workflows, insurance authorization tracking, recurring session scheduling, therapist schedule rotas, and specialized therapy billing verification."
             },
             {
-              title: "What administrative solutions do you provide for GLP-1 and Hormonal clinics?",
-              description: "We streamline patient onboarding, lab result tracking, dosage schedule reminders, recurring prescription fulfillment workflows, and membership billing administration."
+              title: "How quickly can your team integrate with our EHR system?",
+              description: "Our team is experienced with all major behavioral health EHR platforms (SimplePractice, TherapyNotes, Kareo, EHR Your Way, etc.) and can be fully operational within 3 to 5 business days."
             },
             {
-              title: "Can you assist Functional Medicine clinics with complex lab tracking?",
-              description: "Yes! We manage complex multi-lab coordination, extended patient consultation scheduling, custom intake forms, and hybrid cash/insurance billing models."
+              title: "Do you handle prior authorizations and insurance verification?",
+              description: "Yes! We verify eligibility and benefits before the initial appointment and manage ongoing prior authorization renewals to ensure uninterrupted client care."
             },
             {
               title: "Are your operational workflows HIPAA compliant?",
@@ -265,15 +265,15 @@ export default function HomePage() {
               text: "Contact Us",
               href: "#contact-dark-form-card"
             },
-            imageSrc: "https://img.b2bpic.net/free-photo/positive-friendly-business-company-executive-manager-sitting-inside-agency-space-caucasian-young-adult-woman-sitting-office-workspace-while-smiling-heartily-camera_482257-40707.jpg",
-            imageAlt: "Healthcare Business Ops practice consultant"
+            imageSrc: "https://img.b2bpic.net/free-photo/hotel-reception-unfocused_1203-1246.jpg",
+            imageAlt: "Hotel reception unfocused"
           }}
         />
       </div>
 
       <div id="contact-dark-form-card" data-webild-section="ContactDarkFormCard" data-webild-section-id="ContactDarkFormCard-1" data-section="contact-dark-form-card">
         <ContactDarkFormCard
-          title="Ready to Scale Your Behavioral Health, Functional Medicine, or GLP-1 Clinic?"
+          title="Ready to Scale Your Behavioral Health Practice?"
           formTitle="Schedule Your Practice Consultation"
           fields={{
             name: "Full Name",
@@ -284,15 +284,15 @@ export default function HomePage() {
           placeholders={{
             name: "Dr. Sarah Jenkins",
             email: "hello@healthcarebusinessops.com",
-            company: "Behavioral Health / Functional Medicine / GLP-1 Clinic",
+            company: "Behavioral Health Practice",
             message: "Tell us about your practice type and current administrative bottlenecks"
           }}
           submitText="Schedule Consultation"
           sendingText="Sending Request..."
           successText="Thank you. Our practice operations team will reach out shortly."
           errorText="Something went wrong. Please try again."
-          imageSrc="https://img.b2bpic.net/free-photo/ambitious-women-executives-collaborating-diverse-work-environment_482257-114092.jpg"
-          imageAlt="Healthcare Business Ops consultants collaborating"
+          imageSrc="https://img.b2bpic.net/free-photo/wise-doctor-with-stethoscope_1098-140.jpg"
+          imageAlt="Wise doctor with a stethoscope"
           ariaLabel="Contact Healthcare Business Ops"
         />
       </div>

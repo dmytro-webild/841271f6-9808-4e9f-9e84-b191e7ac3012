@@ -38,61 +38,61 @@ const POSITIONS: Position[] = [
     ]
   },
   {
-    id: "glp1-ops",
-    title: "GLP-1 & Hormonal Clinic Care Coordinator",
-    specialty: "Weight Loss & Hormonal Focus",
+    id: "intake-spec",
+    title: "Behavioral Health Intake Specialist",
+    specialty: "Intake & Eligibility Focus",
     type: "Full-time",
     location: "Remote (US)",
-    description: "Manage patient onboarding, lab coordination, dosage tracking reminders, and prescription workflows for specialized GLP-1 weight loss and hormonal health practices.",
+    description: "Manage client onboarding, insurance eligibility verification, prior authorization processing, and initial intake scheduling for behavioral health practices.",
     responsibilities: [
-      "Guide new GLP-1 and hormone therapy patients through onboarding and consent",
-      "Coordinate lab order tracking, prescription fulfillment, and dosage reminders",
-      "Handle patient inquiry triage and appointment scheduling",
-      "Maintain precise patient tracking logs and membership subscription statuses"
+      "Guide new therapy and psychiatry clients through onboarding and intake paperwork",
+      "Verify insurance benefits and obtain prior authorizations prior to appointment dates",
+      "Handle client inquiry triage and recurring session scheduling",
+      "Maintain precise EHR records and client status tracking in SimplePractice and TherapyNotes"
     ],
     requirements: [
-      "2+ years experience in outpatient clinical ops, wellness, or hormonal care practices",
-      "High attention to detail and customer care excellence",
-      "Proficiency with modern healthcare communication and scheduling platforms",
-      "Experience handling recurring patient management systems"
+      "2+ years experience in behavioral health intake, medical reception, or patient access",
+      "High attention to detail and empathetic customer care excellence",
+      "Proficiency with modern behavioral health EHR platforms",
+      "Deep understanding of HIPAA privacy regulations"
     ]
   },
   {
-    id: "fm-coord",
-    title: "Functional Medicine Administrative Coordinator",
-    specialty: "Functional Medicine Focus",
+    id: "ehr-coord",
+    title: "EHR & Scheduling Coordinator",
+    specialty: "Practice Operations Focus",
     type: "Full-time",
     location: "Remote (US)",
-    description: "Support Functional Medicine clinics with complex patient intake histories, specialty lab tracking, extended consultation rotas, and hybrid billing models.",
+    description: "Support mental health practices with clinician schedule management, recurring therapy session rotas, EHR documentation compliance, and client retention.",
     responsibilities: [
-      "Process complex functional health history intake packets and specialty lab orders",
-      "Schedule extended 60/90 minute physician consults and follow-up sessions",
-      "Coordinate cash-pay and insurance claim filing procedures",
-      "Maintain clinic inventory tracking and supplement order workflows"
+      "Manage therapist and psychiatrist appointment calendars and schedule optimization",
+      "Coordinate session reminders and manage intake queue rotas",
+      "Audit documentation workflows and ensure timely clinician sign-offs",
+      "Provide daily operational support to practice leads"
     ],
     requirements: [
-      "2+ years working in Functional, Integrative, or Cash-Based Medical practices",
-      "Familiarity with specialty lab panels (Dutch, GI-MAP, Genova, etc.) is a plus",
-      "Strong technical literacy with EHR and telehealth software",
-      "Empathetic, structured communication style"
+      "2+ years working in mental health, outpatient behavioral health, or therapy practices",
+      "Strong technical literacy with EHR platforms and scheduling tools",
+      "Empathetic, structured communication style",
+      "Proven ability to manage multi-clinician schedules"
     ]
   },
   {
     id: "billing-spec",
-    title: "Specialty Practice Billing & Intake Specialist",
-    specialty: "Cross-Specialty Operations",
+    title: "Behavioral Health Billing Specialist",
+    specialty: "Mental Health Billing",
     type: "Full-time / Part-time",
     location: "Remote (US)",
-    description: "Execute billing verification, claim submissions, patient eligibility checks, and intake processing across our specialized practice focus areas.",
+    description: "Execute billing verification, claim submissions, patient eligibility checks, and intake processing across our behavioral health practice clients.",
     responsibilities: [
       "Verify insurance coverage and benefit eligibility prior to patient appointments",
-      "Submit claims and manage claim denial appeals for specialty practices",
+      "Submit claims and manage claim denial appeals for therapy and psychiatry practices",
       "Audit intake documentation for completeness and HIPAA compliance",
       "Assist practice owners with monthly revenue cycle reporting"
     ],
     requirements: [
-      "Certified Professional Coder (CPC) or 3+ years in medical billing/intake",
-      "Proven track record with Behavioral Health or Specialty Care claims",
+      "Certified Professional Coder (CPC) or 3+ years in behavioral health billing/intake",
+      "Proven track record with therapy and psychiatry billing codes",
       "Strong knowledge of CPT, ICD-10, and modifier coding",
       "Detail-oriented mindset with high analytical capability"
     ]
@@ -105,8 +105,8 @@ const BENEFITS = [
     description: "Work from the comfort of your home office anywhere in the United States with standard operating hours."
   },
   {
-    title: "Specialty Practice Training",
-    description: "Gain deep operational expertise in the fastest growing medical sectors: Behavioral Health, Functional Medicine, and GLP-1 clinics."
+    title: "Behavioral Health Training",
+    description: "Gain deep operational expertise in the growing Behavioral Health sector: therapy, counseling, and psychiatry."
   },
   {
     title: "Competitive Compensation & Benefits",
@@ -148,7 +148,7 @@ export default function CareersPage() {
         />
 
         <Reveal variant="up" delay={0.35} className="mt-[clamp(1rem,2vw,1.5rem)] max-w-[32rem] text-balance text-[length:var(--text-body-lg)] leading-[1.5] text-muted-foreground">
-          We are constantly hiring dedicated administrative talent to support Behavioral Health practices, Functional Medicine clinics, and Weight Loss/GLP-1 hormonal centers.
+          We are constantly hiring dedicated administrative talent to support Behavioral Health practices, therapy centers, and psychiatry clinics.
         </Reveal>
 
         <Reveal variant="up" delay={0.45} className="mt-[clamp(1.75rem,3.4vw,3rem)] flex flex-wrap items-center justify-center gap-x-4 gap-y-5">
