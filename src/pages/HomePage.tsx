@@ -26,8 +26,8 @@ export default function HomePage() {
             text: "See Plans and Pricing",
             href: "#pricing"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/office-arrangement-with-partitions_52683-99758.jpg"
-          imageAlt="Healthcare Business Ops practice management workspace"
+          imageSrc="https://img.b2bpic.net/free-photo/customer-service-cute-blonde-girl-office-shirt-with-headset-computer-typing-laptop_140725-163826.jpg"
+          imageAlt="Customer service cute blonde girl office shirt with headset and computer typing on laptop"
           introDelay={1.2}
           kpis={[
             {
@@ -99,8 +99,8 @@ export default function HomePage() {
               tag: "Focus Area 2",
               title: "Psychiatry & Medical Management",
               description: "Managing medication management rotas, patient intake histories, and ongoing psychiatric care plans.",
-              imageSrc: "https://img.b2bpic.net/free-photo/african-american-doctor-using-touchpad-while-talking-senior-woman-nursing-home_637285-11318.jpg",
-              imageAlt: "Healthcare practitioner working with patient in office"
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-clipboard-glasses_23-2148916110.jpg",
+              imageAlt: "Close up clipboard and glasses"
             },
             {
               title: "Practice Ops Oversight",
@@ -124,8 +124,8 @@ export default function HomePage() {
               tag: "Focus Area 3",
               title: "Intake & Authorization Management",
               description: "Streamlined client onboarding, benefit verification, prior authorization processing, and check-in workflows.",
-              imageSrc: "https://img.b2bpic.net/free-photo/doctor-massages-man-hospital_1157-38788.jpg",
-              imageAlt: "Healthcare professional managing client records"
+              imageSrc: "https://img.b2bpic.net/free-photo/confident-businesswoman-working-with-tablet-desk_1098-21299.jpg",
+              imageAlt: "Confident businesswoman working with tablet at desk"
             },
             {
               title: "Dedicated Practice Focus",
@@ -177,8 +177,8 @@ export default function HomePage() {
               quote: "Healthcare Business Ops transformed our intake and authorization process. Our clinicians reclaimed over 25 hours weekly and eliminated billing backlogs completely.",
               name: "Dr. Marcus Vance",
               role: "Clinical Director",
-              imageSrc: "https://img.b2bpic.net/free-photo/lifestyle-tattooed-people_23-2149667403.jpg",
-              imageAlt: "Lifestyle of tattooed people",
+              imageSrc: "https://img.b2bpic.net/free-photo/doctor-appointment_268835-939.jpg",
+              imageAlt: "Doctor appointment",
               stats: [
                 {
                   label: "Admin time saved",
@@ -195,8 +195,8 @@ export default function HomePage() {
               quote: "Managing client intake and recurring session rotas used to strain our administrative team. HBO brought total operational clarity and structure to our practice.",
               name: "Dr. Elena Russo",
               role: "Practice Owner & Psychologist",
-              imageSrc: "https://img.b2bpic.net/free-photo/cinematic-portrait-woman-working-healthcare-system-having-care-job_23-2151237579.jpg",
-              imageAlt: "Cinematic portrait of woman working in the healthcare system having a care job",
+              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-doing-speech-therapy-with-kids_23-2149110276.jpg",
+              imageAlt: "Young woman doing speech therapy with kids",
               stats: [
                 {
                   label: "Billing backlog",
@@ -213,8 +213,8 @@ export default function HomePage() {
               quote: "In a busy psychiatric practice, operational execution is everything. Their team manages client onboarding, insurance verification, and EHR administration seamlessly.",
               name: "Dr. Chloe Bennett",
               role: "Medical Director & Lead Psychiatrist",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiley-female-doctor-posing-suit-stethoscope_23-2149014356.jpg",
-              imageAlt: "Smiley female doctor posing in suit and stethoscope",
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-working-office-using-printer_23-2149456957.jpg",
+              imageAlt: "Woman working in the office and using printer",
               stats: [
                 {
                   label: "Onboarding speed",
@@ -265,8 +265,8 @@ export default function HomePage() {
               text: "Contact Us",
               href: "#contact-dark-form-card"
             },
-            imageSrc: "https://img.b2bpic.net/free-photo/positive-friendly-business-company-executive-manager-sitting-inside-agency-space-caucasian-young-adult-woman-sitting-office-workspace-while-smiling-heartily-camera_482257-40707.jpg",
-            imageAlt: "Healthcare Business Ops practice consultant"
+            imageSrc: "https://img.b2bpic.net/free-photo/hotel-reception-unfocused_1203-1246.jpg",
+            imageAlt: "Hotel reception unfocused"
           }}
         />
       </div>
@@ -291,8 +291,8 @@ export default function HomePage() {
           sendingText="Sending Request..."
           successText="Thank you. Our practice operations team will reach out shortly."
           errorText="Something went wrong. Please try again."
-          imageSrc="https://img.b2bpic.net/free-photo/ambitious-women-executives-collaborating-diverse-work-environment_482257-114092.jpg"
-          imageAlt="Healthcare Business Ops consultants collaborating"
+          imageSrc="https://img.b2bpic.net/free-photo/wise-doctor-with-stethoscope_1098-140.jpg"
+          imageAlt="Wise doctor with a stethoscope"
           ariaLabel="Contact Healthcare Business Ops"
         />
       </div>
