@@ -43,23 +43,37 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterTrayWordmark
           brand="Healthcare Business Ops"
+          tagline="Remote front desk, intake and practice support for behavioral health."
           wordmark="Healthcare Business Ops"
           columns={[
             {
-              title: "Navigation",
+              title: "Services",
               links: [
                 {
-                  text: "Home",
-                  href: "/"
-                },
-                {
-                  text: "Services",
+                  text: "Virtual Front Desk",
                   href: "/#services"
                 },
                 {
-                  text: "How It Works",
-                  href: "/#how-it-works"
+                  text: "Intake Coordination",
+                  href: "/#services"
                 },
+                {
+                  text: "Scheduling",
+                  href: "/#services"
+                },
+                {
+                  text: "Insurance Verification",
+                  href: "/#services"
+                },
+                {
+                  text: "Practice Management",
+                  href: "/#services"
+                }
+              ]
+            },
+            {
+              title: "Company",
+              links: [
                 {
                   text: "Our Team",
                   href: "/#our-team"
@@ -79,44 +93,6 @@ export default function Layout() {
               ]
             },
             {
-              title: "Specialties",
-              links: [
-                {
-                  text: "Behavioral Health",
-                  href: "/#services"
-                },
-                {
-                  text: "Remote Front Desk",
-                  href: "/#services"
-                },
-                {
-                  text: "Intake & Verification",
-                  href: "/#services"
-                },
-                {
-                  text: "Free Consultation",
-                  href: "/#contact-dark-form-card"
-                }
-              ]
-            },
-            {
-              title: "Careers",
-              links: [
-                {
-                  text: "Open Positions",
-                  href: "/careers#open-positions"
-                },
-                {
-                  text: "Why Join Us",
-                  href: "/careers#why-join"
-                },
-                {
-                  text: "Apply Now",
-                  href: "/careers#apply"
-                }
-              ]
-            },
-            {
               title: "Contact",
               links: [
                 {
@@ -124,12 +100,14 @@ export default function Layout() {
                   href: "mailto:hello@healthcarebusinessops.com"
                 },
                 {
-                  text: "LinkedIn",
-                  href: "#"
+                  text: "Facebook",
+                  href: "https://www.facebook.com/healthcarebusinessops",
+                  external: true
                 },
                 {
-                  text: "Get in Touch",
-                  href: "/#contact-dark-form-card"
+                  text: "Instagram",
+                  href: "https://www.instagram.com/hcbops",
+                  external: true
                 }
               ]
             }
