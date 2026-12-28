@@ -148,24 +148,24 @@ export default function HomePage() {
         <OurTeamSection
           className="bg-transparent"
           tag="Our Team"
-          title="Meet the team behind your front desk"
-          description1="Healthcare Business Ops is led by Fatima Ahsan. She has spent nine years in remote healthcare administration for US practices, and has run the front office of a 10-clinician counseling practice herself: scheduling, calls, billing and every insurance question that came up."
-          description2="Fatima learns how your practice works, then trains the coordinators who cover your desk each day. You always know who is on your account, and you can always reach Fatima."
+          title="A HIPAA-trained team, led by Fatima Ahsan"
+          description1="Healthcare Business Ops is led by Fatima Ahsan, who has spent nine years supporting the front offices of US healthcare practices. Most of our coordinators come from medical and healthcare backgrounds and bring years of hands-on experience with patient calls, scheduling and insurance."
+          description2="Each practice gets a named coordinator for the daily work and Fatima as its account lead, so you always know who to call."
           points={[
             {
               icon: "shieldCheck",
               title: "HIPAA-trained",
-              description: "Every team member completes HIPAA training before working with client information. We sign a Business Associate Agreement (BAA) with your practice first."
+              description: "Every team member completes HIPAA training before working with client information, and we sign a BAA with your practice first."
             },
             {
               icon: "heart",
-              title: "Trained for behavioral health",
-              description: "We speak calmly with people who may be asking for help for the first time, and we know an intake from a medication check."
+              title: "Medical and healthcare backgrounds",
+              description: "Most of our team come from medical and healthcare roles, so insurance terms, EHRs and sensitive calls are familiar from day one."
             },
             {
               icon: "userCheck",
-              title: "Led by one person",
-              description: "Fatima sets up your account, checks the work and answers for it."
+              title: "Led by Fatima",
+              description: "Fatima trains each coordinator on your workflows, checks the work and is your contact for anything bigger."
             }
           ]}
         />
@@ -287,32 +287,40 @@ export default function HomePage() {
           highlight="questions"
           items={[
             {
-              title: "What practices do you work with?",
-              description: "We work exclusively with Behavioral Health practices (psychiatry, therapy, counseling, and mental health centers)."
+              title: "What types of practices do you work with?",
+              description: "We specialize in behavioral health: therapists, counselors, psychologists, psychiatrists and psychiatric nurse practitioners. That includes solo and group practices, in person or telehealth."
             },
             {
-              title: "How do you support Behavioral Health practices?",
-              description: "We handle patient intake workflows, insurance authorization tracking, recurring session scheduling, therapist schedule rotas, and specialized therapy billing verification."
+              title: "What can your team take off my plate?",
+              description: "Inbound calls, new client inquiries, intake paperwork, scheduling, reminders, insurance verification, billing follow-up and day-to-day admin. You choose the tasks and we put them in writing."
             },
             {
-              title: "How quickly can your team integrate with our EHR system?",
-              description: "Our team is experienced with all major behavioral health EHR platforms (SimplePractice, TherapyNotes, Kareo, EHR Your Way, etc.) and can be fully operational within 3 to 5 business days."
+              title: "Is this the same as hiring a virtual assistant?",
+              description: "It covers the same work as a virtual assistant, administrative assistant or remote receptionist. You also get a lead who trains and checks your coordinator, and a backup when that person is away."
             },
             {
-              title: "Do you handle prior authorizations and insurance verification?",
-              description: "Yes! We verify eligibility and benefits before the initial appointment and manage ongoing prior authorization renewals to ensure uninterrupted client care."
+              title: "Which EHRs do you work in?",
+              description: "SimplePractice, TherapyNotes, Practice Better, Healthie, Office Ally and Charm EHR. If you use another system, we learn it during setup."
             },
             {
-              title: "Are your operational workflows HIPAA compliant?",
-              description: "Absolutely. All administrative workflows, patient management procedures, and communications strictly adhere to HIPAA security and privacy regulations."
+              title: "Is your team HIPAA trained?",
+              description: "Yes. Every team member completes HIPAA training before working with client information, and we sign a BAA with your practice before we access any records."
+            },
+            {
+              title: "Who will I work with?",
+              description: "A named coordinator handles your desk each day. Fatima, your account lead, sets everything up, checks the work and is your contact for anything bigger."
+            },
+            {
+              title: "What happens if a caller is in crisis?",
+              description: "We are not clinicians. Before we start, we get your practice's written crisis protocol, and our team follows it on every call."
             }
           ]}
           help={{
-            label: "Direct Support",
-            title: "Have specific questions about your practice?",
-            description: "Speak directly with our specialized practice operations team today.",
+            label: "Free Call",
+            title: "Not sure what you need yet?",
+            description: "Tell us how your front desk runs today and we'll suggest where to start.",
             cta: {
-              text: "Contact Us",
+              text: "Book a Free Call",
               href: "#contact-dark-form-card"
             },
             imageSrc: "https://img.b2bpic.net/free-photo/hotel-reception-unfocused_1203-1246.jpg",
