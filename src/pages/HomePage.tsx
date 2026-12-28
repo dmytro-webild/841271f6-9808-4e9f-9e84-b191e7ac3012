@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import HeroBoardFrame from "@/components/sections/hero/HeroBoardFrame";
 import AboutStatementIconRow from "@/components/sections/about/AboutStatementIconRow";
 import FeaturesBentoWidgets from "@/components/sections/features/FeaturesBentoWidgets";
@@ -10,6 +12,17 @@ import ContactDarkFormCard from "@/components/sections/contact/ContactDarkFormCa
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
 
 export default function HomePage() {
+  const { hash } = useLocation();
+
+  useEffect(() => {
+    if (!hash) return;
+    const id = hash.replace(/^#/, "");
+    const frame = requestAnimationFrame(() => {
+      document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [hash]);
+
   return (
     <>
       <ScrollToneBackdrop />
@@ -324,7 +337,7 @@ export default function HomePage() {
               href: "#contact-dark-form-card"
             },
             imageSrc: "https://img.b2bpic.net/free-photo/hotel-reception-unfocused_1203-1246.jpg",
-            imageAlt: "Calm reception desk area for a practice"
+            imageAlt: "Calm behavioral health practice reception desk area"
           }}
         />
       </div>
@@ -349,8 +362,8 @@ export default function HomePage() {
           sendingText="Sending Request..."
           successText="Thank you. Our practice operations team will reach out shortly."
           errorText="Something went wrong. Please try again."
-          imageSrc="https://img.b2bpic.net/free-photo/office-chair-still-life_23-2151149131.jpg"
-          imageAlt="Office chair still life"
+          imageSrc="photo://calm therapy office with warm natural light, comfortable chairs, and plants"
+          imageAlt="Calm therapy office with warm natural light and comfortable seating"
           ariaLabel="Contact Healthcare Business Ops"
         />
       </div>
