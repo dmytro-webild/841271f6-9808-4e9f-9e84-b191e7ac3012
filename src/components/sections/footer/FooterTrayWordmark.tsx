@@ -6,13 +6,14 @@ import Media from "@/components/kit/Media";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type FooterLink = { text: string; href: string };
+type FooterLink = { text: string; href: string; external?: boolean };
 
 type FooterColumn = { title: string; links: FooterLink[] };
 
 type FooterTrayWordmarkProps = {
   brand: string;
   logoSrc?: string;
+  tagline?: string;
   wordmark?: string;
   columns?: FooterColumn[];
   copyright?: string;
@@ -23,7 +24,7 @@ type FooterTrayWordmarkProps = {
 
 const spring = { type: "spring", bounce: 0.2, duration: 1 } as const;
 
-const FooterTrayWordmark = ({ brand, logoSrc, wordmark, columns = [], copyright, topText = "Back to top", ariaLabel, className }: FooterTrayWordmarkProps) => {
+const FooterTrayWordmark = ({ brand, logoSrc, tagline, wordmark, columns = [], copyright, topText = "Back to top", ariaLabel, className }: FooterTrayWordmarkProps) => {
   const reduce = useReducedMotion();
   const boxRef = useRef<HTMLDivElement>(null);
   const measureRef = useRef<HTMLParagraphElement>(null);
@@ -54,16 +55,23 @@ const FooterTrayWordmark = ({ brand, logoSrc, wordmark, columns = [], copyright,
     <footer aria-label={ariaLabel ?? `${brand} footer`} className={cn("relative bg-background pt-[calc(var(--section-space)/2)] text-foreground", className)}>
       <div className="relative isolate mx-[var(--panel-inset)] mb-[var(--panel-inset)] overflow-hidden rounded-[var(--radius-card)] bg-card pt-[clamp(2.5rem,5vw,4.5rem)] text-card-foreground">
         <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-x-[var(--gap)] gap-y-[clamp(2.5rem,5vw,3.5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
-          <motion.a {...rise(0)} href="#" aria-label={brand} className="flex w-fit min-w-0 items-start">
-            {logoSrc ? (
-              <Media src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[clamp(2rem,3vw,2.5rem)] w-auto max-w-[60vw] object-contain" />
-            ) : (
-              <p className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.2] tracking-[var(--heading-tracking)] [overflow-wrap:anywhere]">{brand}</p>
+          <div className="flex min-w-0 flex-col gap-[0.75rem]">
+            <motion.a {...rise(0)} href="/" aria-label={brand} className="flex w-fit min-w-0 items-start">
+              {logoSrc ? (
+                <Media src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[clamp(2rem,3vw,2.5rem)] w-auto max-w-[60vw] object-contain" />
+              ) : (
+                <p className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.2] tracking-[var(--heading-tracking)] [overflow-wrap:anywhere]">{brand}</p>
+              )}
+            </motion.a>
+            {tagline && (
+              <motion.p {...rise(0.05)} className="max-w-[20rem] text-[length:var(--text-body)] leading-[1.5] text-muted-foreground">
+                {tagline}
+              </motion.p>
             )}
-          </motion.a>
+          </div>
 
           {shown.length > 0 && (
-            <nav aria-label="Footer" className="grid grid-cols-2 gap-x-[var(--gap)] gap-y-[2.5rem] sm:grid-cols-4">
+            <nav aria-label="Footer" className={cn("grid grid-cols-2 gap-x-[var(--gap)] gap-y-[2.5rem]", shown.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-4")}>
               {shown.map((column, i) => (
                 <motion.div key={`${i}-${column.title}`} {...rise(0.1 + i * 0.08)} className="flex min-w-0 flex-col gap-[1rem]">
                   <h3 className="text-[length:var(--text-label)] leading-[1.5] text-muted-foreground [overflow-wrap:anywhere]">{column.title}</h3>
@@ -72,6 +80,8 @@ const FooterTrayWordmark = ({ brand, logoSrc, wordmark, columns = [], copyright,
                       <a
                         key={`${j}-${link.text}`}
                         href={link.href}
+                        target={link.external ? "_blank" : undefined}
+                        rel={link.external ? "noopener noreferrer" : undefined}
                         className="w-fit text-[length:var(--text-body)] leading-[1.5] [overflow-wrap:anywhere] transition-opacity duration-300 hover:opacity-60"
                       >
                         {link.text}

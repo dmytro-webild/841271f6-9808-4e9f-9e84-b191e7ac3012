@@ -29,7 +29,7 @@ export default function HomePage() {
             href: "#pricing"
           }}
           imageSrc="https://img.b2bpic.net/free-photo/customer-service-cute-blonde-girl-office-shirt-with-headset-computer-typing-laptop_140725-163826.jpg"
-          imageAlt="Customer service cute blonde girl office shirt with headset and computer typing on laptop"
+          imageAlt="Front desk coordinator wearing a headset at a laptop"
           introDelay={1.2}
           kpis={[
             {
@@ -100,7 +100,7 @@ export default function HomePage() {
               title: "Scheduling and Client Care Coordination",
               description: "Recurring sessions, reschedules, reminders and waitlists, plus follow-up with clients who cancel or go quiet.",
               imageSrc: "https://img.b2bpic.net/free-photo/3d-render-modern-home-office_1048-17753.jpg",
-              imageAlt: "3D Render of a modern home office"
+              imageAlt: "Quiet remote home office desk for scheduling and client care coordination"
             },
             {
               title: "Insurance Verification and Billing Support",
@@ -124,7 +124,7 @@ export default function HomePage() {
               title: "Practice Management and Workflow Setup",
               description: "EHR setup and cleanup, intake automations, referral tracking and weekly reports that show what is booked, pending and paid.",
               imageSrc: "https://img.b2bpic.net/free-photo/woman-taking-notes-from-her-friend-s-doctor_23-2148944851.jpg",
-              imageAlt: "Woman taking notes from her friends doctor"
+              imageAlt: "Coordinator taking notes during a practice workflow review"
             },
             {
               title: "Systems We Already Know",
@@ -324,33 +324,33 @@ export default function HomePage() {
               href: "#contact-dark-form-card"
             },
             imageSrc: "https://img.b2bpic.net/free-photo/hotel-reception-unfocused_1203-1246.jpg",
-            imageAlt: "Hotel reception unfocused"
+            imageAlt: "Calm reception desk area for a practice"
           }}
         />
       </div>
 
       <div id="contact-dark-form-card" data-webild-section="ContactDarkFormCard" data-webild-section-id="ContactDarkFormCard-1" data-section="contact-dark-form-card">
         <ContactDarkFormCard
-          title="Ready to Scale Your Behavioral Health Practice?"
-          formTitle="Schedule Your Practice Consultation"
+          title="Stop answering the phone between sessions."
+          formTitle="Book a Free Call"
           fields={{
             name: "Full Name",
             email: "Email Address",
-            company: "Practice Name & Specialty",
-            message: "Operational Needs"
+            company: "Practice Name",
+            message: "How can we help?"
           }}
           placeholders={{
-            name: "Dr. Sarah Jenkins",
-            email: "hello@healthcarebusinessops.com",
-            company: "Behavioral Health Practice",
-            message: "Tell us about your practice type and current administrative bottlenecks"
+            name: "Your name",
+            email: "you@yourpractice.com",
+            company: "Practice name and number of clinicians",
+            message: "What do you need help with? Calls, intake, scheduling, insurance? Please leave out any client information."
           }}
-          submitText="Schedule Consultation"
+          submitText="Book My Free Call"
           sendingText="Sending Request..."
           successText="Thank you. Our practice operations team will reach out shortly."
           errorText="Something went wrong. Please try again."
-          imageSrc="https://img.b2bpic.net/free-photo/wise-doctor-with-stethoscope_1098-140.jpg"
-          imageAlt="Wise doctor with a stethoscope"
+          imageSrc="photo://calm therapy office with warm natural light and comfortable armchair"
+          imageAlt="Calm therapy office with warm natural light and comfortable seating"
           ariaLabel="Contact Healthcare Business Ops"
         />
       </div>
