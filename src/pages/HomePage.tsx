@@ -349,8 +349,8 @@ export default function HomePage() {
           sendingText="Sending Request..."
           successText="Thank you. Our practice operations team will reach out shortly."
           errorText="Something went wrong. Please try again."
-          imageSrc="photo://calm therapy office with warm natural light and comfortable armchair"
-          imageAlt="Calm therapy office with warm natural light and comfortable seating"
+          imageSrc="https://img.b2bpic.net/free-photo/office-chair-still-life_23-2151149131.jpg"
+          imageAlt="Office chair still life"
           ariaLabel="Contact Healthcare Business Ops"
         />
       </div>
