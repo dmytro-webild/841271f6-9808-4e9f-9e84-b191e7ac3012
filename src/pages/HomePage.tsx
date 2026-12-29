@@ -156,7 +156,7 @@ export default function HomePage() {
             },
             {
               title: "Insurance Verification and Billing Support",
-              description: "The insurance work that has to happen around every session.",
+              description: "Checked before the session and followed up after it.",
               rows: [
                 {
                   label: "Eligibility and benefits",
@@ -175,12 +175,12 @@ export default function HomePage() {
             {
               title: "Practice Management and Workflow Setup",
               description: "EHR setup and cleanup, intake automations, referral tracking and weekly reports that show what is booked, pending and paid.",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-taking-notes-from-her-friend-s-doctor_23-2148944851.jpg",
-              imageAlt: "Coordinator taking notes during a practice workflow review"
+              imageSrc: "https://img.b2bpic.net/free-photo/potted-plant-near-coffee-laptop_23-2147777786.jpg",
+              imageAlt: "tidy desk with laptop and planner"
             },
             {
               title: "Systems We Already Know",
-              description: "SimplePractice, TherapyNotes, Practice Better, Healthie, Office Ally, Charm EHR, Headway and Availity.",
+              description: "If yours isn't listed, we learn it during setup.",
               tags: [
                 "SimplePractice",
                 "TherapyNotes",
@@ -288,7 +288,7 @@ export default function HomePage() {
               name: "Front Desk Starter",
               price: "$700 a month",
               hours: "40 a month",
-              bestFor: "Solo therapists and psychiatric NPs",
+              bestFor: "Solo clinicians and small practices",
               includes: [
                 "Calls, voicemail and email",
                 "Scheduling and reminders",
@@ -316,7 +316,7 @@ export default function HomePage() {
               name: "Full Practice Support",
               price: "$2,240 a month",
               hours: "160 a month (full time)",
-              bestFor: "Busy multi-clinician practices",
+              bestFor: "Multi-clinician practices and ABA clinics",
               includes: [
                 "Everything in Front Desk + Intake",
                 "Billing support",
@@ -347,6 +347,10 @@ export default function HomePage() {
               description: "Inbound calls, new client inquiries, intake paperwork, scheduling, reminders, insurance verification, billing follow-up and day-to-day admin. You choose the tasks and we put them in writing."
             },
             {
+              title: "Do you cover weekends?",
+              description: "Yes, weekend coverage can be arranged. Tell us the hours you need on your free call and we'll include them in your written agreement."
+            },
+            {
               title: "Is this the same as hiring a virtual assistant?",
               description: "It covers the same work as a virtual assistant, administrative assistant or remote receptionist. You also get a team that trains and checks your coordinator, and a backup when that person is away."
             },
@@ -375,8 +379,8 @@ export default function HomePage() {
               text: "Book a Free Call",
               href: "#contact-dark-form-card"
             },
-            imageSrc: "https://img.b2bpic.net/free-photo/hotel-reception-unfocused_1203-1246.jpg",
-            imageAlt: "Calm behavioral health practice reception desk area"
+            imageSrc: "https://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457019.jpg",
+            imageAlt: "calm modern therapy office reception"
           }}
         />
       </div>

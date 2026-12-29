@@ -103,14 +103,27 @@ export default function PricingPlansSection({
                   )}>
                     {plan.name}
                   </h3>
-                  <div className="mt-3 flex items-baseline gap-1">
-                    <span className={cn(
-                      "font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] font-bold tracking-tight",
-                      plan.isRecommended ? "text-accent" : "text-foreground"
-                    )}>
-                      {plan.price}
-                    </span>
-                  </div>
+                  {(() => {
+                    const priceMatch = plan.price.match(/^(.+?)\s+(a month)$/i);
+                    return (
+                      <div className="mt-3 flex flex-nowrap items-baseline gap-1.5 whitespace-nowrap">
+                        <span className={cn(
+                          "font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] font-bold leading-none tracking-tight",
+                          plan.isRecommended ? "text-accent" : "text-foreground"
+                        )}>
+                          {priceMatch ? priceMatch[1] : plan.price}
+                        </span>
+                        {priceMatch && (
+                          <span className={cn(
+                            "text-[length:var(--text-small)] font-medium leading-none",
+                            plan.isRecommended ? "text-deep-foreground/80" : "text-muted-foreground"
+                          )}>
+                            {priceMatch[2]}
+                          </span>
+                        )}
+                      </div>
+                    );
+                  })()}
                   <p className={cn(
                     "mt-1 text-[length:var(--text-small)] font-medium",
                     plan.isRecommended ? "text-deep-foreground/80" : "text-muted-foreground"
