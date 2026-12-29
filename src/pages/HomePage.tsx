@@ -175,8 +175,8 @@ export default function HomePage() {
             {
               title: "Practice Management and Workflow Setup",
               description: "EHR setup and cleanup, intake automations, referral tracking and weekly reports that show what is booked, pending and paid.",
-              imageSrc: "photo://tidy desk with a laptop and a planner in a bright office",
-              imageAlt: "Tidy desk with a laptop and a planner in a bright office"
+              imageSrc: "https://img.b2bpic.net/free-photo/potted-plant-near-coffee-laptop_23-2147777786.jpg",
+              imageAlt: "tidy desk with laptop and planner"
             },
             {
               title: "Systems We Already Know",
@@ -379,8 +379,8 @@ export default function HomePage() {
               text: "Book a Free Call",
               href: "#contact-dark-form-card"
             },
-            imageSrc: "photo://calm modern reception desk in a warm therapy office with plants",
-            imageAlt: "Calm, modern therapy office reception desk"
+            imageSrc: "https://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457019.jpg",
+            imageAlt: "calm modern therapy office reception"
           }}
         />
       </div>
