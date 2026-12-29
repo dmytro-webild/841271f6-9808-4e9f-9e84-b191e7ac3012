@@ -32,7 +32,7 @@ const SPRING = { type: "spring", bounce: 0.2, duration: 1 } as const;
 export default function PricingPlansSection({
   tag = "Pricing",
   title = "Simple monthly plans",
-  description = "Choose the hours you need. Every plan includes a trained coordinator, an account lead, daily reports and a signed BAA.",
+  description = "Choose the hours you need. Every plan includes a trained coordinator, a backup, daily reports and a signed BAA.",
   plans,
   footerNote = "Plans run month to month. EHR setup, workflow automation and website projects are quoted separately.",
   className,

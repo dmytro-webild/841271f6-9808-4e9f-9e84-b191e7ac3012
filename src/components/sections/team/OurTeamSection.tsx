@@ -36,9 +36,9 @@ const DEFAULT_POINTS: TeamPoint[] = [
   },
   {
     icon: "userCheck",
-    title: "Led by one person",
+    title: "A specialist for each job",
     description:
-      "Fatima sets up your account, checks the work and answers for it.",
+      "Front desk, intake, scheduling and billing support are handled by people trained for that work.",
   },
 ];
 
@@ -46,7 +46,7 @@ export default function OurTeamSection({
   tag = "Our Team",
   title = "Meet the team behind your front desk",
   description1 = "Healthcare Business Ops is led by Fatima Ahsan. She has spent nine years in remote healthcare administration for US practices, and has run the front office of a 10-clinician counseling practice herself: scheduling, calls, billing and every insurance question that came up.",
-  description2 = "Fatima learns how your practice works, then trains the coordinators who cover your desk each day. You always know who is on your account, and you can always reach Fatima.",
+  description2 = "We learn how your practice works and assign a trained team of specialists to handle your desk each day. You always have a dedicated coordinator you can reach directly.",
   points = DEFAULT_POINTS,
   className,
 }: OurTeamSectionProps) {
