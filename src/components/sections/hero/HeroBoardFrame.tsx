@@ -103,8 +103,8 @@ const HeroBoardFrame = ({
       <div className="relative mx-auto flex w-[var(--container)] flex-col items-center text-center">
         {tag && (
           <motion.div {...appear(24, 0)} className="flex max-w-full items-center gap-[0.5rem] rounded-full bg-card px-[0.875rem] py-[0.375rem] text-card-foreground">
-            <List aria-hidden="true" className="size-4 shrink-0 opacity-75" strokeWidth={1.5} />
-            <p className="truncate text-[length:var(--text-label)] leading-[1.5]">{tag}</p>
+            <List aria-hidden="true" className="hidden size-4 shrink-0 opacity-75 sm:block" strokeWidth={1.5} />
+            <p className="whitespace-nowrap text-[length:0.75rem] leading-[1.5] sm:truncate sm:text-[length:var(--text-label)]">{tag}</p>
           </motion.div>
         )}
 
