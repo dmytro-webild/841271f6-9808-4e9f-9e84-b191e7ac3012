@@ -67,30 +67,6 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="about" data-webild-section="AboutStatementIconRow" data-webild-section-id="AboutStatementIconRow-1" data-section="about" data-tone="card">
-        <AboutStatementIconRow
-          className="bg-transparent"
-          title="A new client calls while you’re in session. If nobody picks up, they call the next practice on their list. We’re the team that answers."
-          items={[
-            {
-              icon: "phone-call",
-              title: "Front Desk and Phones",
-              description: "Calls, voicemail and email answered in your practice’s name, during your office hours."
-            },
-            {
-              icon: "calendar-check",
-              title: "Intake and Scheduling",
-              description: "New inquiries called back, matched with the right clinician and booked, with paperwork done before the first session."
-            },
-            {
-              icon: "file-text",
-              title: "Insurance and Billing Support",
-              description: "Benefits and eligibility checked, copays entered, and prior authorizations and claims followed up."
-            }
-          ]}
-        />
-      </div>
-
       <div id="who-we-support" data-webild-section="WhoWeSupportSection" data-webild-section-id="WhoWeSupportSection-1" data-section="who-we-support">
         <WhoWeSupportSection
           className="bg-transparent"
@@ -112,6 +88,30 @@ export default function HomePage() {
             {
               title: "Speech Therapy",
               description: "For speech-language pathologists (SLPs). We book evaluations and weekly sessions, track referrals and verify insurance."
+            }
+          ]}
+        />
+      </div>
+
+      <div id="about" data-webild-section="AboutStatementIconRow" data-webild-section-id="AboutStatementIconRow-1" data-section="about" data-tone="card">
+        <AboutStatementIconRow
+          className="bg-transparent"
+          title="A trained front desk team, without the hiring, training and payroll."
+          items={[
+            {
+              icon: "badge-check",
+              title: "Ready to work",
+              description: "Your coordinator is already HIPAA-trained. We learn your EHR, scripts and scheduling rules, so you don't have to train anyone from zero."
+            },
+            {
+              icon: "users",
+              title: "Covered when someone is away",
+              description: "Sick days and holidays don't leave your phone ringing. A trained backup steps in for your coordinator."
+            },
+            {
+              icon: "tag",
+              title: "One monthly price",
+              description: "No salary, benefits or extra desk to pay for. Plans start at $700 a month and run month to month."
             }
           ]}
         />
