@@ -96,6 +96,10 @@ export default function Layout() {
                 {
                   text: "Privacy Policy",
                   href: "/privacy-policy"
+                },
+                {
+                  text: "Terms of Service",
+                  href: "/terms-of-service"
                 }
               ]
             },
@@ -105,21 +109,23 @@ export default function Layout() {
                 {
                   text: "hello@healthcarebusinessops.com",
                   href: "mailto:hello@healthcarebusinessops.com"
+                }
+              ],
+              socials: [
+                {
+                  name: "facebook",
+                  label: "Facebook",
+                  href: "https://www.facebook.com/healthcarebusinessops"
                 },
                 {
-                  text: "Facebook",
-                  href: "https://www.facebook.com/healthcarebusinessops",
-                  external: true
-                },
-                {
-                  text: "Instagram",
-                  href: "https://www.instagram.com/hcbops",
-                  external: true
+                  name: "instagram",
+                  label: "Instagram",
+                  href: "https://www.instagram.com/hcbops"
                 }
               ]
             }
           ]}
-          copyright="© 2026 Healthcare Business Ops. All rights reserved."
+          copyright="© 2027 Healthcare Business Ops. All rights reserved."
           topText="Back to top"
         />
       </footer>
