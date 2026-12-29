@@ -22,7 +22,7 @@ const WHY_JOIN_ITEMS: WhyJoinItem[] = [
   {
     number: "1",
     title: "Fully remote",
-    description: "Work from home during US Eastern or Central office hours.",
+    description: "Work from home during US office hours.",
   },
   {
     number: "2",
