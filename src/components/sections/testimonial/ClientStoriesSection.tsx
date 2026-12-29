@@ -167,14 +167,14 @@ export default function ClientStoriesSection({
               className="flex w-[82vw] max-w-[340px] shrink-0 snap-start sm:w-[340px]"
             >
               <article className="flex w-full flex-col rounded-[var(--radius-card)] bg-card p-4 text-card-foreground shadow-xs ring-1 ring-border">
-                <div className="aspect-video w-full shrink-0 overflow-hidden rounded-[var(--radius-image)] bg-foreground">
+                <div className="relative aspect-video w-full shrink-0 overflow-hidden rounded-[var(--radius-image)] bg-foreground">
                   <iframe
                     src={story.videoSrc}
                     title={`Video testimonial from ${story.name}`}
                     loading="lazy"
                     allow="autoplay; fullscreen"
                     allowFullScreen
-                    className="block size-full rounded-[var(--radius-image)] border-0 bg-foreground"
+                    className="absolute left-0 top-0 block h-[200%] w-[200%] origin-[0_0] [transform:scale(0.5)] border-0 bg-foreground"
                   />
                 </div>
 

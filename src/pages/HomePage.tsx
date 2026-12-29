@@ -224,7 +224,7 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="testimonials" data-webild-section="ClientStoriesSection" data-webild-section-id="ClientStoriesSection-1" data-section="testimonials">
+      <div id="testimonials" className="scroll-mt-[90px]" data-webild-section="ClientStoriesSection" data-webild-section-id="ClientStoriesSection-1" data-section="testimonials">
         <ClientStoriesSection
           className="bg-transparent"
           tag="Client Stories"
