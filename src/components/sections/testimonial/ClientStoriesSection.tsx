@@ -1,3 +1,5 @@
+import { useCallback, useEffect, useRef, useState } from "react";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
 import MakroTitle from "@/components/kit/MakroTitle";
 import { clsx, type ClassValue } from "clsx";
@@ -28,7 +30,14 @@ type ClientStoriesSectionProps = {
   className?: string;
 };
 
+type ScrollState = {
+  scrollable: boolean;
+  canPrev: boolean;
+  canNext: boolean;
+};
+
 const SPRING = { type: "spring", bounce: 0.2, duration: 1 } as const;
+const CARD_GAP = 16;
 
 export default function ClientStoriesSection({
   tag,
@@ -39,12 +48,91 @@ export default function ClientStoriesSection({
   className,
 }: ClientStoriesSectionProps) {
   const reduce = useReducedMotion();
+  const scrollerRef = useRef<HTMLDivElement>(null);
+  const trackRef = useRef<HTMLUListElement>(null);
+  const [scrollState, setScrollState] = useState<ScrollState>({
+    scrollable: false,
+    canPrev: false,
+    canNext: false,
+  });
+
+  const stories = [
+    {
+      videoSrc: featured.videoSrc,
+      text: featured.caption,
+      isQuote: false,
+      name: featured.name,
+      line: featured.line,
+    },
+    ...items.map((item) => ({
+      videoSrc: item.videoSrc,
+      text: item.quote,
+      isQuote: true,
+      name: item.name,
+      line: item.line,
+    })),
+  ];
+
+  const updateScrollState = useCallback(() => {
+    const el = scrollerRef.current;
+    if (!el) return;
+    const maxScroll = el.scrollWidth - el.clientWidth;
+    const scrollable = maxScroll > 2;
+    setScrollState({
+      scrollable,
+      canPrev: scrollable && el.scrollLeft > 2,
+      canNext: scrollable && el.scrollLeft < maxScroll - 2,
+    });
+  }, []);
+
+  useEffect(() => {
+    const el = scrollerRef.current;
+    const track = trackRef.current;
+    if (!el) return;
+
+    updateScrollState();
+
+    const handleScroll = () => updateScrollState();
+    el.addEventListener("scroll", handleScroll, { passive: true });
+    window.addEventListener("resize", updateScrollState);
+
+    const observer =
+      typeof ResizeObserver !== "undefined"
+        ? new ResizeObserver(updateScrollState)
+        : null;
+    observer?.observe(el);
+    if (track) observer?.observe(track);
+
+    return () => {
+      el.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", updateScrollState);
+      observer?.disconnect();
+    };
+  }, [updateScrollState]);
+
+  const scrollByCard = useCallback(
+    (direction: -1 | 1) => {
+      const el = scrollerRef.current;
+      const track = trackRef.current;
+      if (!el) return;
+
+      const firstCard = track?.querySelector("li");
+      const cardWidth = firstCard ? firstCard.getBoundingClientRect().width : 340;
+      const step = cardWidth + CARD_GAP;
+
+      el.scrollBy({
+        left: direction * step,
+        behavior: reduce ? "auto" : "smooth",
+      });
+    },
+    [reduce]
+  );
 
   return (
     <section
       aria-label={ariaLabel ?? tag ?? title}
       className={cn(
-        "relative bg-background py-[var(--section-space)] text-foreground",
+        "relative bg-background py-[clamp(2.5rem,4vw,3.5rem)] text-foreground",
         className
       )}
     >
@@ -54,7 +142,7 @@ export default function ClientStoriesSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "0px 0px -8% 0px" }}
           transition={SPRING}
-          className="mb-[20px] whitespace-nowrap rounded-full bg-card px-[14px] py-[6px] text-[length:var(--text-label)] leading-[1.5] text-card-foreground shadow-xs ring-1 ring-border"
+          className="mb-3 whitespace-nowrap rounded-full bg-card px-[14px] py-[6px] text-[length:var(--text-label)] leading-[1.5] text-card-foreground shadow-xs ring-1 ring-border"
         >
           {tag}
         </motion.p>
@@ -63,43 +151,26 @@ export default function ClientStoriesSection({
           text={title}
           className="max-w-[18ch] text-center text-[length:var(--text-h2)] leading-[1.25] tracking-[-0.03em]"
         />
+      </div>
 
-        <div className="mt-[clamp(2.5rem,5vw,4rem)] flex w-full flex-col gap-[var(--gap)]">
-          <article className="grid w-full grid-cols-1 items-center gap-[clamp(1.25rem,2.5vw,2rem)] rounded-[var(--radius-card)] bg-card p-[clamp(16px,2vw,24px)] text-card-foreground shadow-xs ring-1 ring-border lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]">
-            <div className="aspect-video w-full overflow-hidden rounded-[var(--radius-image)] bg-foreground">
-              <iframe
-                src={featured.videoSrc}
-                title={`Video testimonial from ${featured.name}`}
-                loading="lazy"
-                allow="autoplay; fullscreen"
-                allowFullScreen
-                className="block size-full rounded-[var(--radius-image)] border-0 bg-foreground"
-              />
-            </div>
-
-            <div className="flex flex-col justify-center px-[clamp(4px,1vw,16px)] py-[clamp(4px,1vw,12px)]">
-              <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.25] tracking-[-0.02em] text-foreground [overflow-wrap:anywhere]">
-                {featured.name}
-              </h3>
-              <p className="mt-1.5 text-[length:var(--text-body-lg)] leading-[1.45] text-muted-foreground [overflow-wrap:anywhere]">
-                {featured.line}
-              </p>
-              <p className="mt-4 text-[length:var(--text-small)] leading-[1.55] text-muted-foreground [overflow-wrap:anywhere]">
-                {featured.caption}
-              </p>
-            </div>
-          </article>
-
-          <div className="grid w-full grid-cols-1 gap-[var(--gap)] lg:grid-cols-3">
-            {items.map((item) => (
-              <article
-                key={item.name}
-                className="flex h-full flex-col rounded-[var(--radius-card)] bg-card p-[clamp(16px,2vw,24px)] text-card-foreground shadow-xs ring-1 ring-border"
-              >
-                <div className="aspect-[4/3] w-full overflow-hidden rounded-[var(--radius-image)] bg-foreground">
+      <div
+        ref={scrollerRef}
+        className="mt-[clamp(1.5rem,2.5vw,2rem)] w-full overflow-x-auto overflow-y-hidden scroll-px-[var(--gutter)] snap-x snap-mandatory py-2 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
+      >
+        <ul
+          ref={trackRef}
+          className="mx-auto flex w-max flex-nowrap items-stretch gap-4 px-[var(--gutter)]"
+        >
+          {stories.map((story) => (
+            <li
+              key={story.name}
+              className="flex w-[82vw] max-w-[340px] shrink-0 snap-start sm:w-[340px]"
+            >
+              <article className="flex w-full flex-col rounded-[var(--radius-card)] bg-card p-4 text-card-foreground shadow-xs ring-1 ring-border">
+                <div className="aspect-video w-full shrink-0 overflow-hidden rounded-[var(--radius-image)] bg-foreground">
                   <iframe
-                    src={item.videoSrc}
-                    title={`Video testimonial from ${item.name}`}
+                    src={story.videoSrc}
+                    title={`Video testimonial from ${story.name}`}
                     loading="lazy"
                     allow="autoplay; fullscreen"
                     allowFullScreen
@@ -107,24 +178,54 @@ export default function ClientStoriesSection({
                   />
                 </div>
 
-                <div className="mt-5 flex flex-1 flex-col justify-between gap-5 px-1 pb-1">
-                  <blockquote className="text-[length:var(--text-body-lg)] leading-[1.55] text-foreground [overflow-wrap:anywhere]">
-                    {item.quote}
-                  </blockquote>
-                  <div>
-                    <p className="text-[length:var(--text-body)] font-bold leading-[1.4] text-foreground [overflow-wrap:anywhere]">
-                      {item.name}
+                <div className="mt-4 flex flex-1 flex-col justify-between gap-4 px-1 pb-1">
+                  {story.isQuote ? (
+                    <blockquote className="text-[length:var(--text-body)] leading-[1.5] text-foreground [overflow-wrap:anywhere]">
+                      {story.text}
+                    </blockquote>
+                  ) : (
+                    <p className="text-[length:var(--text-body)] leading-[1.5] text-muted-foreground [overflow-wrap:anywhere]">
+                      {story.text}
                     </p>
-                    <p className="mt-0.5 text-[length:var(--text-small)] leading-[1.45] text-muted-foreground [overflow-wrap:anywhere]">
-                      {item.line}
+                  )}
+
+                  <div>
+                    <p className="text-[length:var(--text-body)] font-bold leading-[1.35] text-foreground [overflow-wrap:anywhere]">
+                      {story.name}
+                    </p>
+                    <p className="mt-0.5 text-[length:var(--text-small)] leading-[1.4] text-muted-foreground [overflow-wrap:anywhere]">
+                      {story.line}
                     </p>
                   </div>
                 </div>
               </article>
-            ))}
-          </div>
-        </div>
+            </li>
+          ))}
+        </ul>
       </div>
+
+      {scrollState.scrollable && (
+        <div className="mx-auto mt-5 flex w-[var(--container)] items-center justify-center gap-3">
+          <button
+            type="button"
+            aria-label="Previous testimonials"
+            disabled={!scrollState.canPrev}
+            onClick={() => scrollByCard(-1)}
+            className="grid size-11 cursor-pointer place-items-center rounded-full bg-card text-foreground shadow-xs ring-1 ring-border transition-[background-color,color,box-shadow,opacity] duration-200 hover:bg-accent hover:text-accent-foreground hover:ring-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:cursor-default disabled:opacity-35 disabled:hover:bg-card disabled:hover:text-foreground disabled:hover:ring-border"
+          >
+            <ArrowLeft aria-hidden="true" className="size-5" strokeWidth={1.5} />
+          </button>
+          <button
+            type="button"
+            aria-label="Next testimonials"
+            disabled={!scrollState.canNext}
+            onClick={() => scrollByCard(1)}
+            className="grid size-11 cursor-pointer place-items-center rounded-full bg-card text-foreground shadow-xs ring-1 ring-border transition-[background-color,color,box-shadow,opacity] duration-200 hover:bg-accent hover:text-accent-foreground hover:ring-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring disabled:cursor-default disabled:opacity-35 disabled:hover:bg-card disabled:hover:text-foreground disabled:hover:ring-border"
+          >
+            <ArrowRight aria-hidden="true" className="size-5" strokeWidth={1.5} />
+          </button>
+        </div>
+      )}
     </section>
   );
 }
