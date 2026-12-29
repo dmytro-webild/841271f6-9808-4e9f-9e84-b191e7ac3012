@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import HeroBoardFrame from "@/components/sections/hero/HeroBoardFrame";
 import AboutStatementIconRow from "@/components/sections/about/AboutStatementIconRow";
+import WhoWeSupportSection from "@/components/sections/who-we-support/WhoWeSupportSection";
 import FeaturesBentoWidgets from "@/components/sections/features/FeaturesBentoWidgets";
 import OurTeamSection from "@/components/sections/team/OurTeamSection";
 import MetricsTrayCounters from "@/components/sections/metrics/MetricsTrayCounters";
@@ -30,9 +31,9 @@ export default function HomePage() {
       <div id="home" data-webild-section="HeroBoardFrame" data-webild-section-id="HeroBoardFrame-1" data-section="home">
         <HeroBoardFrame
           className="bg-transparent"
-          tag="Therapy • Counseling • Psychiatry"
+          tag="Therapy • Psychiatry • ABA • Speech Therapy"
           title="The remote front desk and intake team for behavioral health practices."
-          description="We answer your calls, book your intakes, verify insurance and keep your EHR up to date, so your hours go to clients. You get one account lead and a HIPAA-trained team behind her."
+          description="We answer your calls, book your intakes, verify insurance and keep your EHR up to date, so your hours go to clients. You get a dedicated coordinator and a HIPAA-trained team of specialists."
           primaryButton={{
             text: "Book a Free Call",
             href: "#contact-dark-form-card"
@@ -46,16 +47,16 @@ export default function HomePage() {
           introDelay={1.2}
           kpis={[
             {
-              label: "Founder’s experience:",
-              value: "9 years in healthcare administration"
+              label: "Our experience:",
+              value: "Over 9 years in healthcare administration"
             },
             {
               label: "Practice focus:",
-              value: "1 specialty, behavioral health"
+              value: "Behavioral health, ABA and speech therapy"
             },
             {
               label: "Your point of contact:",
-              value: "1 account lead"
+              value: "1 dedicated coordinator"
             }
           ]}
         />
@@ -64,7 +65,7 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutStatementIconRow" data-webild-section-id="AboutStatementIconRow-1" data-section="about" data-tone="card">
         <AboutStatementIconRow
           className="bg-transparent"
-          title="A new client calls while you’re in session. If nobody picks up, they call the next therapist on their list. We’re the team that answers."
+          title="A new client calls while you’re in session. If nobody picks up, they call the next practice on their list. We’re the team that answers."
           items={[
             {
               icon: "phone-call",
@@ -85,12 +86,38 @@ export default function HomePage() {
         />
       </div>
 
+      <div id="who-we-support" data-webild-section="WhoWeSupportSection" data-webild-section-id="WhoWeSupportSection-1" data-section="who-we-support">
+        <WhoWeSupportSection
+          className="bg-transparent"
+          tag="Who We Support"
+          title="Practices we work with"
+          items={[
+            {
+              title: "Therapy and Counseling",
+              description: "For therapists, counselors and psychologists. We call new inquiries back, book recurring sessions and check benefits."
+            },
+            {
+              title: "Psychiatry",
+              description: "For psychiatrists and psychiatric nurse practitioners. We handle intakes, follow-up visits, prior authorizations and patient messages."
+            },
+            {
+              title: "ABA Clinics and BCBAs",
+              description: "For ABA clinics and behavior analysts. We answer parent inquiries, collect intake packets, check benefits and follow up on authorizations."
+            },
+            {
+              title: "Speech Therapy",
+              description: "For speech-language pathologists (SLPs). We book evaluations and weekly sessions, track referrals and verify insurance."
+            }
+          ]}
+        />
+      </div>
+
       <div id="services" data-webild-section="FeaturesBentoWidgets" data-webild-section-id="FeaturesBentoWidgets-1" data-section="services" data-tone="deep" data-gallery>
         <FeaturesBentoWidgets
           className="bg-transparent"
           tag="What We Do"
           title="Your whole front office, handled remotely"
-          description="Fill one role or hand over the full desk. We cover the jobs a therapy or psychiatry practice usually hires for."
+          description="Fill one role or hand over the full desk. We cover the jobs therapy, psychiatry, ABA and speech therapy practices usually hire for."
           backgroundImageSrc="https://img.b2bpic.net/free-photo/contemporary-room-workplace-office-supplies-concept_53876-16311.jpg"
           items={[
             {
@@ -161,9 +188,9 @@ export default function HomePage() {
         <OurTeamSection
           className="bg-transparent"
           tag="Our Team"
-          title="A HIPAA-trained team, led by Fatima Ahsan"
-          description1="Healthcare Business Ops is led by Fatima Ahsan, who has spent nine years supporting the front offices of US healthcare practices. Most of our coordinators come from medical and healthcare backgrounds and bring years of hands-on experience with patient calls, scheduling and insurance."
-          description2="Each practice gets a named coordinator for the daily work and Fatima as its account lead, so you always know who to call."
+          title="A trained team of healthcare specialists"
+          description1="Fatima Ahsan is the owner of Healthcare Business Ops. She has over nine years of experience in healthcare administration, working with behavioral health, pediatric and telehealth practices."
+          description2="She has built a trained team of specialists who handle the daily work, from front desk and intake to scheduling, insurance verification and billing support. Each practice has a dedicated coordinator it can reach directly."
           points={[
             {
               icon: "shieldCheck",
@@ -177,8 +204,8 @@ export default function HomePage() {
             },
             {
               icon: "userCheck",
-              title: "Led by Fatima",
-              description: "Fatima trains each coordinator on your workflows, checks the work and is your contact for anything bigger."
+              title: "A specialist for each job",
+              description: "Front desk, intake, scheduling and billing support are handled by people trained for that work."
             }
           ]}
         />
@@ -187,15 +214,15 @@ export default function HomePage() {
       <div id="what-you-can-count-on" data-webild-section="MetricsTrayCounters" data-webild-section-id="MetricsTrayCounters-1" data-section="what-you-can-count-on">
         <MetricsTrayCounters
           title="What you can count on"
-          description="The same standards on every account, from a solo therapist to a group practice."
+          description="The same standards on every account, from a solo clinician to a multi-provider clinic."
           items={[
             {
-              value: "9 years",
-              label: "Of US healthcare admin experience leading your account"
+              value: "9+ years",
+              label: "Of healthcare administration experience behind our team"
             },
             {
-              value: "1 lead",
-              label: "Who knows your practice by name"
+              value: "1 contact",
+              label: "A dedicated coordinator who knows your practice by name"
             },
             {
               value: "Daily",
@@ -321,7 +348,7 @@ export default function HomePage() {
             },
             {
               title: "Who will I work with?",
-              description: "A named coordinator handles your desk each day. Fatima, your account lead, sets everything up, checks the work and is your contact for anything bigger."
+              description: "A named coordinator handles your desk each day. Your account lead sets everything up, checks the work and is your contact for anything bigger."
             },
             {
               title: "What happens if a caller is in crisis?",
