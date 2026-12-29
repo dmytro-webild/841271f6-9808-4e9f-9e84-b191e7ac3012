@@ -37,9 +37,9 @@ const WHY_JOIN_ITEMS: WhyJoinItem[] = [
   },
   {
     number: "4",
-    title: "A lead who backs you up",
+    title: "A team that backs you up",
     description:
-      "Fatima trains you on each account and is there when a call or a case gets difficult.",
+      "You're trained on each account, and a team lead is there when a call or a case gets difficult.",
   },
 ];
 
@@ -65,7 +65,7 @@ const ROLES: RoleItem[] = [
     id: "intake-and-front-desk-coordinator",
     title: "Intake and Front Desk Coordinator",
     overview:
-      "Answer calls and new client inquiries for therapy and psychiatry practices, book intakes and keep the EHR current.",
+      "Answer calls and new client inquiries for therapy, psychiatry, ABA and speech therapy practices, book intakes and keep the EHR current.",
     responsibilities: [
       "Answer inbound calls, voicemail and email.",
       "Follow up with new inquiries and book intakes.",

@@ -1,4 +1,5 @@
 import { Outlet } from "react-router-dom";
+import LogoMark from "@/components/LogoMark";
 import NavbarFloatingPill from "@/components/navbars/NavbarFloatingPill";
 import FooterTrayWordmark from "@/components/sections/footer/FooterTrayWordmark";
 
@@ -8,6 +9,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarFloatingPill
           brand="Healthcare Business Ops"
+          logo={<LogoMark />}
           navItems={[
             {
               name: "Services",
@@ -43,7 +45,8 @@ export default function Layout() {
       <footer data-webild-section="Footer" data-section="footer">
         <FooterTrayWordmark
           brand="Healthcare Business Ops"
-          tagline="Remote front desk, intake and practice support for behavioral health."
+          logo={<LogoMark />}
+          tagline="Remote front desk, intake and practice support for behavioral health, ABA and speech therapy practices."
           wordmark="Healthcare Business Ops"
           columns={[
             {

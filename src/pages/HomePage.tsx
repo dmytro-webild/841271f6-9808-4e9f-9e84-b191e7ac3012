@@ -270,7 +270,7 @@ export default function HomePage() {
         <PricingPlansSection
           tag="Pricing"
           title="Simple monthly plans"
-          description="Choose the hours you need. Every plan includes a trained coordinator, an account lead, daily reports and a signed BAA."
+          description="Choose the hours you need. Every plan includes a trained coordinator, a backup, daily reports and a signed BAA."
           plans={[
             {
               name: "Front Desk Starter",
@@ -328,7 +328,7 @@ export default function HomePage() {
           items={[
             {
               title: "What types of practices do you work with?",
-              description: "We specialize in behavioral health: therapists, counselors, psychologists, psychiatrists and psychiatric nurse practitioners. That includes solo and group practices, in person or telehealth."
+              description: "We specialize in behavioral health: therapists, counselors, psychologists, psychiatrists and psychiatric nurse practitioners. We also work with ABA clinics, BCBAs and speech-language pathologists (SLPs). That includes solo and group practices, in person or telehealth."
             },
             {
               title: "What can your team take off my plate?",
@@ -336,7 +336,7 @@ export default function HomePage() {
             },
             {
               title: "Is this the same as hiring a virtual assistant?",
-              description: "It covers the same work as a virtual assistant, administrative assistant or remote receptionist. You also get a lead who trains and checks your coordinator, and a backup when that person is away."
+              description: "It covers the same work as a virtual assistant, administrative assistant or remote receptionist. You also get a team that trains and checks your coordinator, and a backup when that person is away."
             },
             {
               title: "Which EHRs do you work in?",
@@ -348,7 +348,7 @@ export default function HomePage() {
             },
             {
               title: "Who will I work with?",
-              description: "A named coordinator handles your desk each day. Your account lead sets everything up, checks the work and is your contact for anything bigger."
+              description: "A dedicated coordinator handles your desk each day, supported by our team of specialists. If your coordinator is away, a trained backup steps in."
             },
             {
               title: "What happens if a caller is in crisis?",

@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
@@ -12,6 +12,7 @@ type FooterColumn = { title: string; links: FooterLink[] };
 
 type FooterTrayWordmarkProps = {
   brand: string;
+  logo?: ReactNode;
   logoSrc?: string;
   tagline?: string;
   wordmark?: string;
@@ -24,7 +25,7 @@ type FooterTrayWordmarkProps = {
 
 const spring = { type: "spring", bounce: 0.2, duration: 1 } as const;
 
-const FooterTrayWordmark = ({ brand, logoSrc, tagline, wordmark, columns = [], copyright, topText = "Back to top", ariaLabel, className }: FooterTrayWordmarkProps) => {
+const FooterTrayWordmark = ({ brand, logo, logoSrc, tagline, wordmark, columns = [], copyright, topText = "Back to top", ariaLabel, className }: FooterTrayWordmarkProps) => {
   const reduce = useReducedMotion();
   const boxRef = useRef<HTMLDivElement>(null);
   const measureRef = useRef<HTMLParagraphElement>(null);
@@ -56,11 +57,14 @@ const FooterTrayWordmark = ({ brand, logoSrc, tagline, wordmark, columns = [], c
       <div className="relative isolate mx-[var(--panel-inset)] mb-[var(--panel-inset)] overflow-hidden rounded-[var(--radius-card)] bg-card pt-[clamp(2.5rem,5vw,4.5rem)] text-card-foreground">
         <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-x-[var(--gap)] gap-y-[clamp(2.5rem,5vw,3.5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]">
           <div className="flex min-w-0 flex-col gap-[0.75rem]">
-            <motion.a {...rise(0)} href="/" aria-label={brand} className="flex w-fit min-w-0 items-start">
+            <motion.a {...rise(0)} href="/" aria-label={brand} className="flex w-fit min-w-0 items-center gap-[10px]">
               {logoSrc ? (
                 <Media src={logoSrc} alt={brand} loading="lazy" decoding="async" className="h-[clamp(2rem,3vw,2.5rem)] w-auto max-w-[60vw] object-contain" />
               ) : (
-                <p className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.2] tracking-[var(--heading-tracking)] [overflow-wrap:anywhere]">{brand}</p>
+                <>
+                  {logo}
+                  <p className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.2] tracking-[var(--heading-tracking)] [overflow-wrap:anywhere]">{brand}</p>
+                </>
               )}
             </motion.a>
             {tagline && (
