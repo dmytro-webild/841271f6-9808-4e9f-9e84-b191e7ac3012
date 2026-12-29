@@ -130,7 +130,7 @@ const FeaturesBentoWidgets = ({ ariaLabel, tag, title, description, items, backg
                     variants={{ hidden: { scale: 1.18 }, shown: { scale: 1, transition: { duration: 1.4, ease: [0.22, 1, 0.36, 1], delay: (index % 3) * 0.1 } } }}
                     className="absolute inset-0 -z-2 size-full object-cover"
                   />
-                  <div aria-hidden="true" className="absolute inset-0 -z-1 bg-linear-to-b from-black/70 via-black/25 to-black/10" />
+                  <div aria-hidden="true" className="absolute inset-0 -z-1 bg-linear-to-b from-black/85 via-black/60 to-black/25" />
                 </>
               )}
               {item.tag && (
