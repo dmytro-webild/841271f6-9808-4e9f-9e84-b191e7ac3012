@@ -20,7 +20,10 @@ const Layer = ({ tone, index, tops, scrollY, span, reduce }: LayerProps) => {
     const top = tops.current[index];
     if (top === undefined) return 0;
     const vh = window.innerHeight;
-    const progress = (y + vh - top) / (vh * span);
+    const progress =
+      tone === "deep"
+        ? (y - top) / (vh * span)
+        : (y + vh - top) / (vh * span);
     if (reduce) return progress >= 0.5 ? 1 : 0;
     return Math.min(1, Math.max(0, progress));
   });
