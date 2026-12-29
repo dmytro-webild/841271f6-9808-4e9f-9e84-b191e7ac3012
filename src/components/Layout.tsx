@@ -92,6 +92,10 @@ export default function Layout() {
                 {
                   text: "Careers",
                   href: "/careers"
+                },
+                {
+                  text: "Privacy Policy",
+                  href: "/privacy-policy"
                 }
               ]
             },
