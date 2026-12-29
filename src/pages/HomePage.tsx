@@ -45,18 +45,22 @@ export default function HomePage() {
           imageSrc="https://img.b2bpic.net/free-photo/customer-service-cute-blonde-girl-office-shirt-with-headset-computer-typing-laptop_140725-163826.jpg"
           imageAlt="Front desk coordinator wearing a headset at a laptop"
           introDelay={1.2}
-          kpis={[
+          cards={[
             {
-              label: "Our experience:",
-              value: "Over 9 years in healthcare administration"
+              title: "Over 9 years",
+              description: "Of experience in healthcare administration"
             },
             {
-              label: "Practice focus:",
-              value: "Behavioral health, ABA and speech therapy"
+              title: "HIPAA-trained",
+              description: "Every team member, with a BAA signed before we start"
             },
             {
-              label: "Your point of contact:",
-              value: "1 dedicated coordinator"
+              title: "Your own coordinator",
+              description: "One dedicated person who learns how your practice runs"
+            },
+            {
+              title: "From $700 a month",
+              description: "For 40 hours of front desk and admin support"
             }
           ]}
         />
@@ -132,9 +136,17 @@ export default function HomePage() {
             },
             {
               title: "Virtual Front Desk",
-              description: "Inbound calls, voicemail and email covered during your Eastern or Central office hours.",
-              value: "Mon–Fri",
-              valueLabel: "Inbound calls, voicemail and email covered during your Eastern or Central office hours."
+              description: "Calls, voicemail and email answered in your practice's name, during your office hours.",
+              rows: [
+                {
+                  label: "Monday to Friday",
+                  value: "Covered"
+                },
+                {
+                  label: "Weekends",
+                  value: "On request"
+                }
+              ]
             },
             {
               title: "Scheduling and Client Care Coordination",
@@ -217,20 +229,20 @@ export default function HomePage() {
           description="The same standards on every account, from a solo clinician to a multi-provider clinic."
           items={[
             {
-              value: "9+ years",
-              label: "Of healthcare administration experience behind our team"
+              value: "Daily report",
+              label: "Calls, bookings and open items, sent at the end of each day"
             },
             {
-              value: "1 contact",
-              label: "A dedicated coordinator who knows your practice by name"
+              value: "Trained backup",
+              label: "Someone who knows your desk steps in when your coordinator is away"
             },
             {
-              value: "Daily",
-              label: "End-of-day report on calls, bookings and open items"
+              value: "Weekend coverage",
+              label: "Saturday and Sunday hours can be arranged when you need them"
             },
             {
-              value: "Backup",
-              label: "A second trained person, so your desk stays covered"
+              value: "Month to month",
+              label: "Plans run month to month, with scope and price in writing"
             }
           ]}
           ariaLabel="What you can count on"
