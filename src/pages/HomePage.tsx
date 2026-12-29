@@ -5,6 +5,7 @@ import AboutStatementIconRow from "@/components/sections/about/AboutStatementIco
 import WhoWeSupportSection from "@/components/sections/who-we-support/WhoWeSupportSection";
 import FeaturesBentoWidgets from "@/components/sections/features/FeaturesBentoWidgets";
 import OurTeamSection from "@/components/sections/team/OurTeamSection";
+import ClientStoriesSection from "@/components/sections/testimonial/ClientStoriesSection";
 import MetricsTrayCounters from "@/components/sections/metrics/MetricsTrayCounters";
 import WorkflowFourSteps from "@/components/sections/howitworks/WorkflowFourSteps";
 import PricingPlansSection from "@/components/sections/pricing/PricingPlansSection";
@@ -218,6 +219,40 @@ export default function HomePage() {
               icon: "userCheck",
               title: "A specialist for each job",
               description: "Front desk, intake, scheduling and billing support are handled by people trained for that work."
+            }
+          ]}
+        />
+      </div>
+
+      <div id="testimonials" data-webild-section="ClientStoriesSection" data-webild-section-id="ClientStoriesSection-1" data-section="testimonials">
+        <ClientStoriesSection
+          className="bg-transparent"
+          tag="Client Stories"
+          title="What clients say"
+          featured={{
+            videoSrc: "https://drive.google.com/file/d/1q0vVjt9bhdJzRVV6fc9axQXaoWgMwuBf/preview",
+            name: "Leah Gillam, LCSW",
+            line: "Selah Counseling Center",
+            caption: "Watch Leah talk about working with us."
+          }}
+          items={[
+            {
+              videoSrc: "https://drive.google.com/file/d/1eRdy2Y4d-OYV5myjLJVfnpl6P4LNG7RH/preview",
+              quote: "“They are very dedicated. They are honest. They work hard to accomplish tasks.”",
+              name: "Dr. Sharon Saline",
+              line: "Clinical psychologist"
+            },
+            {
+              videoSrc: "https://drive.google.com/file/d/1QGGW3CE1FVq0XNXpUi2W_spf3T32mH3p/preview",
+              quote: "“She's very proactive and has a very good attention to detail.”",
+              name: "Angela Stanford",
+              line: "Registered dietitian, Vital Nutrition and Wellness"
+            },
+            {
+              videoSrc: "https://drive.google.com/file/d/1SXBlR2lp8_RUr-y1OKDRdLKxhfJwor3n/preview",
+              quote: "“I warmly and highly recommend Fatima. Trust her. She is absolutely amazing.”",
+              name: "Dr. Ilona Berkoben",
+              line: "Functional medicine practitioner"
             }
           ]}
         />
