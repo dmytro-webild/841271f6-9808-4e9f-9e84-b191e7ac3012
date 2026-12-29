@@ -130,25 +130,41 @@ const FeaturesBentoWidgets = ({ ariaLabel, tag, title, description, items, backg
                     variants={{ hidden: { scale: 1.18 }, shown: { scale: 1, transition: { duration: 1.4, ease: [0.22, 1, 0.36, 1], delay: (index % 3) * 0.1 } } }}
                     className="absolute inset-0 -z-2 size-full object-cover"
                   />
-                  <div aria-hidden="true" className="absolute inset-0 -z-1 bg-linear-to-b from-black/85 via-black/60 to-black/25" />
+                  <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-1 bg-black/15" />
                 </>
               )}
-              {item.tag && (
-                <p
-                  className={cn(
-                    "mb-[16px] w-fit max-w-full rounded-full px-[12px] py-[4px] text-[length:var(--text-label)] leading-[1.5]",
-                    photo ? "bg-white/15 text-white backdrop-blur-md" : "bg-accent text-accent-foreground",
-                  )}
-                >
-                  {item.tag}
-                </p>
-              )}
-              <h3 className="max-w-[16ch] text-[length:var(--text-h3)] leading-[1.3] tracking-[-0.03em] text-balance [overflow-wrap:anywhere]">{item.title}</h3>
-              {item.description && (
-                <p className={cn("mt-[10px] max-w-[22rem] text-[length:var(--text-body)] leading-[1.5] text-balance", photo ? "text-white/85" : "text-deep-foreground/65")}>
-                  {item.description}
-                </p>
-              )}
+              <div
+                className={cn(
+                  "flex flex-col items-center",
+                  photo && "relative -mx-[clamp(24px,3vw,36px)] -mt-[clamp(24px,3vw,36px)] -mb-16 self-stretch px-[clamp(24px,3vw,36px)] pt-[clamp(24px,3vw,36px)] pb-16",
+                )}
+              >
+                {photo && (
+                  <div
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 -z-1"
+                    style={{
+                      backgroundImage: "linear-gradient(to bottom, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.8) calc(100% - 3rem), rgba(0, 0, 0, 0) 100%)",
+                    }}
+                  />
+                )}
+                {item.tag && (
+                  <p
+                    className={cn(
+                      "mb-[16px] w-fit max-w-full rounded-full px-[12px] py-[4px] text-[length:var(--text-label)] leading-[1.5]",
+                      photo ? "bg-white/15 text-white backdrop-blur-md" : "bg-accent text-accent-foreground",
+                    )}
+                  >
+                    {item.tag}
+                  </p>
+                )}
+                <h3 className="max-w-[16ch] text-[length:var(--text-h3)] leading-[1.3] tracking-[-0.03em] text-balance [overflow-wrap:anywhere]">{item.title}</h3>
+                {item.description && (
+                  <p className={cn("mt-[10px] max-w-[22rem] text-[length:var(--text-body)] leading-[1.5] text-balance", photo ? "text-white/85" : "text-deep-foreground/65")}>
+                    {item.description}
+                  </p>
+                )}
+              </div>
               {item.value ? (
                 <motion.div
                   variants={{ hidden: { opacity: 0, y: 24 }, shown: { opacity: 1, y: 0, transition: { ...reveal, delay: 0.3 } } }}
