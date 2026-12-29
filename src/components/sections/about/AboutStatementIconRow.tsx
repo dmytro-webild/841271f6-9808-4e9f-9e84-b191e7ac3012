@@ -3,7 +3,6 @@ import { motion, useReducedMotion } from "motion/react";
 import Icon, { type IconName } from "@/components/kit/Icon";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import MakroTitle from "@/components/kit/MakroTitle";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -24,7 +23,15 @@ const AboutStatementIconRow = ({ title, items, ariaLabel, className }: AboutStat
   return (
     <section aria-label={ariaLabel ?? "About"} className={cn("relative bg-background py-[var(--section-space)] text-foreground", className)}>
       <div className="mx-auto flex w-[var(--container)] flex-col items-center">
-        <MakroTitle text={title} className="max-w-[18em] text-center text-[length:var(--text-h2)] leading-[1.25] tracking-[-0.03em]" />
+        <motion.h2
+          initial={reduce ? false : { opacity: 1, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0 }}
+          transition={{ type: "spring", bounce: 0.2, duration: 0.8 }}
+          className="max-w-[18em] text-center text-[length:var(--text-h2)] leading-[1.25] tracking-[-0.03em] text-foreground text-balance [overflow-wrap:anywhere]"
+        >
+          {title}
+        </motion.h2>
         {count > 0 && (
           <motion.div
             initial={reduce ? false : { opacity: 0, y: 48 }}

@@ -53,7 +53,13 @@ const ScrollToneBackdrop = ({ span = 0.3 }: { span?: number }) => {
     setTones(zones.map(toneOf));
     const observer = new ResizeObserver(measure);
     observer.observe(document.body);
-    return () => observer.disconnect();
+    window.addEventListener("resize", measure, { passive: true });
+    window.addEventListener("load", measure);
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("resize", measure);
+      window.removeEventListener("load", measure);
+    };
   }, []);
 
   return (
