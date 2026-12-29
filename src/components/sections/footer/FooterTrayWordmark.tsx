@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { motion, useReducedMotion } from "motion/react";
+import { Facebook, Instagram } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import Media from "@/components/kit/Media";
@@ -8,7 +9,16 @@ const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
 type FooterLink = { text: string; href: string; external?: boolean };
 
-type FooterColumn = { title: string; links: FooterLink[] };
+type FooterSocial = { name: "facebook" | "instagram"; label: string; href: string };
+
+type FooterColumn = { title: string; links: FooterLink[]; socials?: FooterSocial[] };
+
+function SocialIcon({ name }: { name: FooterSocial["name"] }) {
+  if (name === "facebook") {
+    return <Facebook aria-hidden="true" className="size-5" strokeWidth={1.75} />;
+  }
+  return <Instagram aria-hidden="true" className="size-5" strokeWidth={1.75} />;
+}
 
 type FooterTrayWordmarkProps = {
   brand: string;
@@ -92,6 +102,22 @@ const FooterTrayWordmark = ({ brand, logo, logoSrc, tagline, wordmark, columns =
                       </a>
                     ))}
                   </div>
+                  {column.socials && column.socials.length > 0 && (
+                    <div className="flex items-center gap-2.5">
+                      {column.socials.map((social) => (
+                        <a
+                          key={social.href}
+                          href={social.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={social.label}
+                          className="flex size-11 shrink-0 items-center justify-center rounded-full bg-background text-foreground ring-1 ring-border transition-colors duration-300 hover:bg-accent hover:text-accent-foreground hover:ring-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                        >
+                          <SocialIcon name={social.name} />
+                        </a>
+                      ))}
+                    </div>
+                  )}
                 </motion.div>
               ))}
             </nav>

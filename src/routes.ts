@@ -8,4 +8,5 @@ export const routes: Route[] = [
   { path: '/', label: 'Home', pageFile: 'HomePage' },
   { path: '/careers', label: 'Careers', pageFile: 'CareersPage' },
   { path: '/privacy-policy', label: 'Privacy Policy', pageFile: 'PrivacyPolicyPage' },
+  { path: '/terms-of-service', label: 'Terms of Service', pageFile: 'TermsOfServicePage' },
 ];
