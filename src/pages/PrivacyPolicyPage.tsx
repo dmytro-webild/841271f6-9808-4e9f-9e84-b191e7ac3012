@@ -50,7 +50,7 @@ export default function PrivacyPolicyPage() {
             Effective January 1, 2027
           </p>
           <p className="mt-6 text-[length:var(--text-body-lg)] leading-[1.65] text-foreground">
-            This policy explains what Healthcare Business Ops collects through this website, how we use it and the choices you have.
+            This policy explains what Healthcare Business Ops LLC collects through this website, how we use it and the choices you have.
           </p>
         </header>
 
