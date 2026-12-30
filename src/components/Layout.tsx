@@ -107,8 +107,8 @@ export default function Layout() {
               title: "Contact",
               links: [
                 {
-                  text: "hello@healthcarebusinessops.com",
-                  href: "mailto:hello@healthcarebusinessops.com"
+                  text: "fatimahcbops@gmail.com",
+                  href: "mailto:fatimahcbops@gmail.com"
                 }
               ],
               socials: [

@@ -152,10 +152,10 @@ export default function PrivacyPolicyPage() {
             <p className="mt-3 text-[length:var(--text-body-lg)] leading-[1.7] text-muted-foreground">
               If we change this policy, we will post the new version here with a new date. Questions? Email{" "}
               <a
-                href="mailto:hello@healthcarebusinessops.com"
+                href="mailto:fatimahcbops@gmail.com"
                 className="btn-link text-[length:var(--text-body-lg)]"
               >
-                hello@healthcarebusinessops.com
+                fatimahcbops@gmail.com
               </a>
               .
             </p>
