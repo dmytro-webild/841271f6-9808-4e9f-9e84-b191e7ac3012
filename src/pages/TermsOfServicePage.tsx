@@ -50,7 +50,7 @@ export default function TermsOfServicePage() {
             Effective January 1, 2027
           </p>
           <p className="mt-6 text-[length:var(--text-body-lg)] leading-[1.65] text-foreground">
-            These terms apply to your use of this website. By using it, you agree to them.
+            These terms apply to your use of this website, which is run by Healthcare Business Ops LLC. By using it, you agree to them.
           </p>
         </header>
 
