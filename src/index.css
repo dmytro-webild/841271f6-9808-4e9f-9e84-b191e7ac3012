@@ -463,3 +463,29 @@
     transition: none;
   }
 }
+
+body .calendly-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  z-index: 99999;
+}
+
+@media (max-width: 975px) {
+  body .calendly-overlay .calendly-popup {
+    top: 3.125rem;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: calc(100dvh - 3.125rem);
+    max-width: 100%;
+    max-height: calc(100dvh - 3.125rem);
+    transform: none;
+  }
+
+  body .calendly-overlay .calendly-popup-content {
+    height: 100%;
+  }
+}
