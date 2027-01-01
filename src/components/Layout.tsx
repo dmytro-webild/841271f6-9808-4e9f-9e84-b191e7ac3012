@@ -34,7 +34,7 @@ export default function Layout() {
           ]}
           cta={{
             text: "Book a Free Call",
-            href: "/#contact-dark-form-card"
+            href: "https://calendly.com/healthcarebusinessops/45min"
           }}
           introDelay={1.2}
         />

@@ -19,6 +19,7 @@ interface NavbarFloatingPillProps {
 
 const spring = { type: "spring", bounce: 0.2, duration: 1 } as const;
 const variantSpring = { type: "spring", bounce: 0, duration: 0.8 } as const;
+const isExternalHref = (href: string) => /^https?:\/\//i.test(href);
 
 const NavbarFloatingPill = ({ brand, logo, logoSrc, navItems, cta, menuText = "Menu", closeText = "Close", introDelay = 0 }: NavbarFloatingPillProps) => {
   const [open, setOpen] = useState(false);
@@ -84,7 +85,12 @@ const NavbarFloatingPill = ({ brand, logo, logoSrc, navItems, cta, menuText = "M
 
           <div className="flex shrink-0 items-center gap-[0.5rem]">
             {cta && (
-              <a href={cta.href} className="btn-secondary btn-nav btn-sm hidden lg:inline-flex">
+              <a
+                href={cta.href}
+                target={isExternalHref(cta.href) ? "_blank" : undefined}
+                rel={isExternalHref(cta.href) ? "noopener noreferrer" : undefined}
+                className="btn-secondary btn-nav btn-sm hidden lg:inline-flex"
+              >
                 {cta.text}
               </a>
             )}
@@ -145,7 +151,13 @@ const NavbarFloatingPill = ({ brand, logo, logoSrc, navItems, cta, menuText = "M
                   ))}
                 </div>
                 {cta && (
-                  <a href={cta.href} onClick={() => setOpen(false)} className="btn-primary self-start lg:hidden">
+                  <a
+                    href={cta.href}
+                    target={isExternalHref(cta.href) ? "_blank" : undefined}
+                    rel={isExternalHref(cta.href) ? "noopener noreferrer" : undefined}
+                    onClick={() => setOpen(false)}
+                    className="btn-primary self-start lg:hidden"
+                  >
                     {cta.text}
                   </a>
                 )}

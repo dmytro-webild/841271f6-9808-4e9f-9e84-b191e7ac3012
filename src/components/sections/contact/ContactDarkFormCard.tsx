@@ -13,6 +13,8 @@ type ContactData = { name: string; email: string; company: string; message: stri
 
 type ContactDarkFormCardProps = {
   title: string;
+  description?: string;
+  cta?: { text: string; href: string };
   formTitle?: string;
   fields?: Partial<{ name: string; email: string; company: string; message: string }>;
   placeholders?: Partial<{ name: string; email: string; company: string; message: string }>;
@@ -61,6 +63,8 @@ const ImagePanel = ({ src, alt, reduce }: { src: string; alt: string; reduce: bo
 
 const ContactDarkFormCard = ({
   title,
+  description,
+  cta,
   formTitle,
   fields,
   placeholders,
@@ -100,6 +104,35 @@ const ContactDarkFormCard = ({
               imageSrc ? "max-w-[18ch]" : "max-w-[12ch]",
             )}
           />
+          {description && (
+            <motion.p
+              initial={reduce ? false : { opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+              transition={spring(0.05)}
+              className="mt-[clamp(1rem,2vw,1.5rem)] max-w-[38rem] text-balance text-[length:var(--text-body-lg)] leading-[1.5] text-muted-foreground"
+            >
+              {description}
+            </motion.p>
+          )}
+          {cta && (
+            <motion.div
+              initial={reduce ? false : { opacity: 0, y: 24 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+              transition={spring(0.1)}
+              className="mt-[clamp(1.25rem,2.4vw,2rem)]"
+            >
+              <a
+                href={cta.href}
+                target={/^https?:\/\//i.test(cta.href) ? "_blank" : undefined}
+                rel={/^https?:\/\//i.test(cta.href) ? "noopener noreferrer" : undefined}
+                className="btn-primary btn-lg"
+              >
+                {cta.text}
+              </a>
+            </motion.div>
+          )}
         </div>
         <motion.div
           initial={reduce ? false : { opacity: 0, y: 72 }}

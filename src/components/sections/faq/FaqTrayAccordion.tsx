@@ -144,7 +144,12 @@ const FaqTrayAccordion = ({ tag, title, highlight, items, help, ariaLabel, class
                   {help.title}
                 </h3>
                 {help.description && <p className="mt-3 text-[length:var(--text-body)] leading-[1.6] text-muted-foreground">{help.description}</p>}
-                <a href={help.cta.href} className="btn-primary mt-6">
+                <a
+                  href={help.cta.href}
+                  target={/^https?:\/\//i.test(help.cta.href) ? "_blank" : undefined}
+                  rel={/^https?:\/\//i.test(help.cta.href) ? "noopener noreferrer" : undefined}
+                  className="btn-primary mt-6"
+                >
                   {help.cta.text}
                 </a>
               </div>

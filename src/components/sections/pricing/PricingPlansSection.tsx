@@ -163,6 +163,8 @@ export default function PricingPlansSection({
               <div className="mt-8 pt-4">
                 <a
                   href={plan.buttonHref}
+                  target={/^https?:\/\//i.test(plan.buttonHref) ? "_blank" : undefined}
+                  rel={/^https?:\/\//i.test(plan.buttonHref) ? "noopener noreferrer" : undefined}
                   className={cn(
                     "w-full justify-center",
                     plan.isRecommended ? "btn-primary btn-lime" : "btn-primary"
