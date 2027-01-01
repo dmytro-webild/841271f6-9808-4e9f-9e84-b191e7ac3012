@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useRef, type ReactNode } from "react";
 import { motion, useReducedMotion, useScroll, useSpring, useTransform } from "motion/react";
 import { List } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
@@ -18,9 +18,11 @@ type HeroBoardFrameProps = {
   description?: string;
   primaryButton?: Button;
   secondaryButton?: Button;
-  imageSrc: string;
+  imageSrc?: string;
   imageAlt?: string;
+  media?: ReactNode;
   cards?: HeroCard[];
+  trustLine?: ReactNode;
   introDelay?: number;
   ariaLabel?: string;
   className?: string;
@@ -39,7 +41,9 @@ const HeroBoardFrame = ({
   secondaryButton,
   imageSrc,
   imageAlt = "",
+  media,
   cards = [],
+  trustLine,
   introDelay = 0,
   ariaLabel,
   className,
@@ -118,17 +122,26 @@ const HeroBoardFrame = ({
             initial={reduce ? false : { opacity: 0, clipPath: "inset(6% 6% 6% 6% round 24px)" }}
             animate={{ opacity: 1, clipPath: "inset(0% 0% 0% 0% round 24px)" }}
             transition={{ ...calm, delay: introDelay + BOARD_AT }}
-            className="relative h-[240px] overflow-hidden rounded-[var(--radius-card)] bg-card sm:h-[300px] lg:h-auto lg:min-h-[420px]"
+            className={cn(
+              "relative overflow-hidden rounded-[var(--radius-card)] lg:h-auto lg:min-h-[420px]",
+              media
+                ? "min-h-[288px] sm:min-h-[300px]"
+                : "h-[240px] bg-card sm:h-[300px]",
+            )}
           >
-            <MotionMedia
-              src={imageSrc}
-              alt={imageAlt}
-              loading="eager"
-              decoding="async"
-              fetchPriority="high"
-              style={{ y: imageY, scale: 1.06 }}
-              className="absolute inset-0 size-full object-cover object-[50%_25%]"
-            />
+            {media ? (
+              media
+            ) : imageSrc ? (
+              <MotionMedia
+                src={imageSrc}
+                alt={imageAlt}
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
+                style={{ y: imageY, scale: 1.06 }}
+                className="absolute inset-0 size-full object-cover object-[50%_25%]"
+              />
+            ) : null}
           </motion.div>
 
           {cards.length > 0 && (
@@ -152,6 +165,17 @@ const HeroBoardFrame = ({
             </div>
           )}
         </div>
+
+        {trustLine && (
+          <motion.p
+            initial={reduce ? false : { opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ ...spring, delay: introDelay + BOARD_AT + 0.45 }}
+            className="mt-5 text-center text-[length:var(--text-small)] leading-[1.6] text-muted-foreground sm:mt-6"
+          >
+            {trustLine}
+          </motion.p>
+        )}
       </div>
     </section>
   );
