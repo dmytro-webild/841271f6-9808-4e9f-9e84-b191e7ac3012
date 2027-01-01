@@ -42,10 +42,12 @@ const spring = (delay = 0) => ({ type: "spring" as const, bounce: 0.2, duration:
 function buildCalendlyUrl(baseUrl: string, data: ContactData): string {
   try {
     const url = new URL(baseUrl);
-    if (data.name) url.searchParams.set("name", data.name);
-    if (data.email) url.searchParams.set("email", data.email);
-    if (data.company) url.searchParams.set("a1", data.company);
-    if (data.message) url.searchParams.set("a2", data.message);
+    const params = new URLSearchParams(url.search);
+    if (data.name) params.set("name", data.name);
+    if (data.email) params.set("email", data.email);
+    if (data.company) params.set("a1", data.company);
+    if (data.message) params.set("a2", data.message);
+    url.search = params.toString().replace(/\+/g, "%20");
     return url.toString();
   } catch {
     return baseUrl;
@@ -56,24 +58,16 @@ function openCalendlyPopup(baseUrl: string, data: ContactData): boolean {
   if (typeof window === "undefined" || typeof window.Calendly?.initPopupWidget !== "function") {
     return false;
   }
-  const customAnswers: Record<string, string> = {};
-  if (data.company) customAnswers.a1 = data.company;
-  if (data.message) customAnswers.a2 = data.message;
 
   window.Calendly.initPopupWidget({
-    url: baseUrl,
-    prefill: {
-      name: data.name,
-      email: data.email,
-      customAnswers,
-    },
+    url: buildCalendlyUrl(baseUrl, data),
   });
   return true;
 }
 
 function openCalendlyOrRedirect(baseUrl: string, data: ContactData): void {
   if (!openCalendlyPopup(baseUrl, data)) {
-    window.location.href = buildCalendlyUrl(baseUrl, data);
+    window.location.href = baseUrl;
   }
 }
 
