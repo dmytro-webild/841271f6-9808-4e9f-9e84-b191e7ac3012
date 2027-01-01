@@ -60,7 +60,7 @@ export default function PrivacyPolicyPage() {
               Information we collect
             </h2>
             <p className="mt-3 text-[length:var(--text-body-lg)] leading-[1.7] text-muted-foreground">
-              When you fill in our contact form, we collect your name, email address, practice name and message. When you book a call, our scheduling tool, Calendly, collects your name, email address and answers to our booking questions under its own privacy policy. When you apply for a role, we collect your name, email address, phone number, resume or LinkedIn link and experience. Our website host may also record basic technical details, such as your browser, device, IP address and the pages you visit.
+              When you fill in our contact form, we collect your name, email address, practice name and message. When you book a call, our scheduling tool, Calendly, collects your name, email address and answers to our booking questions under its own privacy policy. If you start with our contact form, we pass your answers to Calendly so you don&apos;t have to type them twice. When you apply for a role, we collect your name, email address, phone number, resume or LinkedIn link and experience. Our website host may also record basic technical details, such as your browser, device, IP address and the pages you visit.
             </p>
           </section>
 

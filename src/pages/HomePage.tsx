@@ -423,12 +423,12 @@ export default function HomePage() {
       <div id="contact-dark-form-card" data-webild-section="ContactDarkFormCard" data-webild-section-id="ContactDarkFormCard-1" data-section="contact-dark-form-card">
         <ContactDarkFormCard
           title="Stop answering the phone between sessions."
-          description="Pick a time for a free 20-minute Zoom call. We'll look at what is taking up your time and what we could take over."
+          description="Pick a time for a free 20-minute strategy call. We'll look at your no-shows, the past clients who stopped booking and the inquiries that never became intakes."
           cta={{
             text: "Book a Free Call",
             href: "https://calendly.com/healthcarebusinessops/45min"
           }}
-          formTitle="Prefer to send a message?"
+          formTitle="Tell us about your practice"
           fields={{
             name: "Full Name",
             email: "Email Address",
@@ -441,9 +441,11 @@ export default function HomePage() {
             company: "Practice name and number of clinicians",
             message: "What do you need help with? Calls, intake, scheduling, insurance? Please leave out any client information."
           }}
-          submitText="Send Message"
-          sendingText="Sending Request..."
-          successText="Thank you. Our practice operations team will reach out shortly."
+          submitText="Send and Pick a Time"
+          sendingText="Sending..."
+          successText="Thank you. Now pick a time for your call."
+          openCalendarText="Open the Calendar"
+          calendlyUrl="https://calendly.com/healthcarebusinessops/45min"
           errorText="Something went wrong. Please try again."
           imageSrc="https://img.b2bpic.net/free-photo/elegant-plants-decoration-vase_23-2149334645.jpg"
           imageAlt="Elegant plants decoration vase"
