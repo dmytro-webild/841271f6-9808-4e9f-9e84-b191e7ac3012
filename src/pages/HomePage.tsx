@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import HeroBoardFrame from "@/components/sections/hero/HeroBoardFrame";
+import HeroScheduleCard from "@/components/sections/hero/HeroScheduleCard";
 import AboutStatementIconRow from "@/components/sections/about/AboutStatementIconRow";
 import WhoWeSupportSection from "@/components/sections/who-we-support/WhoWeSupportSection";
 import FeaturesBentoWidgets from "@/components/sections/features/FeaturesBentoWidgets";
@@ -43,27 +44,35 @@ export default function HomePage() {
             text: "See Plans and Pricing",
             href: "#pricing"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/customer-service-cute-blonde-girl-office-shirt-with-headset-computer-typing-laptop_140725-163826.jpg"
-          imageAlt="Front desk coordinator wearing a headset at a laptop"
+          media={<HeroScheduleCard />}
           introDelay={1.2}
           cards={[
             {
-              title: "Over 9 years",
-              description: "Of experience in healthcare administration"
+              title: "No-shows rebooked",
+              description: "We contact clients who miss a session and fill the gaps from your waitlist"
             },
             {
-              title: "HIPAA-trained",
-              description: "Every team member, with a BAA signed before we start"
+              title: "New inquiries called back",
+              description: "Before they give up and book with someone else"
             },
             {
               title: "Your own coordinator",
-              description: "One dedicated person who learns how your practice runs"
+              description: "One dedicated person who learns how your practice runs, with a trained backup"
             },
             {
               title: "From $700 a month",
-              description: "For 40 hours of front desk and admin support"
+              description: "40 hours of support, with no salary, benefits or hiring"
             }
           ]}
+          trustLine={
+            <>
+              HIPAA-trained team
+              <span className="mx-2" aria-hidden="true">•</span>
+              BAA signed before we start
+              <span className="mx-2" aria-hidden="true">•</span>
+              Over 9 years in healthcare administration
+            </>
+          }
         />
       </div>
 
