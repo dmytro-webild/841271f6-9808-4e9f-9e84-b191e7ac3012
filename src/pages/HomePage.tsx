@@ -37,7 +37,7 @@ export default function HomePage() {
           description="We answer your calls, book your intakes, verify insurance and keep your EHR up to date, so your hours go to clients. You get a dedicated coordinator and a HIPAA-trained team of specialists."
           primaryButton={{
             text: "Book a Free Call",
-            href: "#contact-dark-form-card"
+            href: "https://calendly.com/healthcarebusinessops/45min"
           }}
           secondaryButton={{
             text: "See Plans and Pricing",
@@ -330,7 +330,7 @@ export default function HomePage() {
                 "Intake paperwork"
               ],
               buttonText: "Book a Free Call",
-              buttonHref: "#contact-dark-form-card"
+              buttonHref: "https://calendly.com/healthcarebusinessops/45min"
             },
             {
               name: "Front Desk + Intake",
@@ -345,7 +345,7 @@ export default function HomePage() {
                 "Waitlist management"
               ],
               buttonText: "Book a Free Call",
-              buttonHref: "#contact-dark-form-card"
+              buttonHref: "https://calendly.com/healthcarebusinessops/45min"
             },
             {
               name: "Full Practice Support",
@@ -360,7 +360,7 @@ export default function HomePage() {
                 "Weekly owner reports"
               ],
               buttonText: "Book a Free Call",
-              buttonHref: "#contact-dark-form-card"
+              buttonHref: "https://calendly.com/healthcarebusinessops/45min"
             }
           ]}
           footerNote="Plans run month to month. EHR setup, workflow automation and website projects are quoted separately."
@@ -412,7 +412,7 @@ export default function HomePage() {
             description: "Tell us how your front desk runs today and we'll suggest where to start.",
             cta: {
               text: "Book a Free Call",
-              href: "#contact-dark-form-card"
+              href: "https://calendly.com/healthcarebusinessops/45min"
             },
             imageSrc: "https://img.b2bpic.net/free-photo/women-work-office-using-printer_23-2149457019.jpg",
             imageAlt: "calm modern therapy office reception"
@@ -423,7 +423,12 @@ export default function HomePage() {
       <div id="contact-dark-form-card" data-webild-section="ContactDarkFormCard" data-webild-section-id="ContactDarkFormCard-1" data-section="contact-dark-form-card">
         <ContactDarkFormCard
           title="Stop answering the phone between sessions."
-          formTitle="Book a Free Call"
+          description="Pick a time for a free 20-minute Zoom call. We'll look at what is taking up your time and what we could take over."
+          cta={{
+            text: "Book a Free Call",
+            href: "https://calendly.com/healthcarebusinessops/45min"
+          }}
+          formTitle="Prefer to send a message?"
           fields={{
             name: "Full Name",
             email: "Email Address",
@@ -436,7 +441,7 @@ export default function HomePage() {
             company: "Practice name and number of clinicians",
             message: "What do you need help with? Calls, intake, scheduling, insurance? Please leave out any client information."
           }}
-          submitText="Book My Free Call"
+          submitText="Send Message"
           sendingText="Sending Request..."
           successText="Thank you. Our practice operations team will reach out shortly."
           errorText="Something went wrong. Please try again."

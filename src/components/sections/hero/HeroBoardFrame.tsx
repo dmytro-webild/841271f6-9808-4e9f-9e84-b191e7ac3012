@@ -29,6 +29,7 @@ type HeroBoardFrameProps = {
 const spring = { type: "spring", bounce: 0.2, duration: 1 } as const;
 const calm = { duration: 1.4, ease: [0.22, 1, 0.36, 1] } as const;
 const BOARD_AT = 0.8;
+const isExternalHref = (href: string) => /^https?:\/\//i.test(href);
 
 const HeroBoardFrame = ({
   tag,
@@ -85,12 +86,22 @@ const HeroBoardFrame = ({
         {(primaryButton || secondaryButton) && (
           <motion.div {...appear(48, 0.6)} className="mt-[clamp(1.75rem,3.4vw,3rem)] flex flex-wrap items-center justify-center gap-x-[1rem] gap-y-[1.25rem]">
             {primaryButton && (
-              <a href={primaryButton.href} className="btn-primary btn-lg">
+              <a
+                href={primaryButton.href}
+                target={isExternalHref(primaryButton.href) ? "_blank" : undefined}
+                rel={isExternalHref(primaryButton.href) ? "noopener noreferrer" : undefined}
+                className="btn-primary btn-lg"
+              >
                 {primaryButton.text}
               </a>
             )}
             {secondaryButton && (
-              <a href={secondaryButton.href} className="btn-secondary btn-lg bg-card">
+              <a
+                href={secondaryButton.href}
+                target={isExternalHref(secondaryButton.href) ? "_blank" : undefined}
+                rel={isExternalHref(secondaryButton.href) ? "noopener noreferrer" : undefined}
+                className="btn-secondary btn-lg bg-card"
+              >
                 {secondaryButton.text}
               </a>
             )}
